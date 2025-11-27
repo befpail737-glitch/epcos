@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Application Note: DC-Link Design for Photovoltaic Inverters - EPCOS Distributor News</title>
+    <meta name="description" content="Technical guidance for designing reliable DC-link circuits using EPCOS components in photovoltaic inverter applications. Addressing challenges in solar power conversion.">
+    <meta name="keywords" content="EPCOS application note, DC-link design, photovoltaic inverters, solar power conversion, solar inverter design">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="New Application Note: DC-Link Design for Photovoltaic Inverters">
+    <meta property="og:description" content="Technical guidance for designing reliable DC-link circuits using EPCOS components in photovoltaic inverter applications. Addressing challenges in solar power conversion.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://epcos.elec-distributor.com/news/news3.html">
+    <meta property="og:image" content="https://epcos.elec-distributor.com/assets/images/news-article-placeholder.jpg">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "New Application Note: DC-Link Design for Photovoltaic Inverters",
+        "description": "Technical guidance for designing reliable DC-link circuits using EPCOS components in photovoltaic inverter applications. Addressing challenges in solar power conversion.",
+        "author": {
+            "@type": "Organization",
+            "name": "LiTong Electronics"
+        },
+        "datePublished": "2023-08-30T10:00:00+08:00",
+        "dateModified": "2023-08-30T10:00:00+08:00",
+        "image": "https://epcos.elec-distributor.com/assets/images/news-article-placeholder.jpg",
+        "publisher": {
+            "@type": "Organization",
+            "name": "LiTong Electronics",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://epcos.elec-distributor.com/assets/images/litong-logo.png"
+            }
+        }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="/">EPCOS Distributor</a></h1>
+                    <p>LiTong - TDK-EPCOS Authorized Agent</p>
+                </div>
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>info@elec-distributor.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: +86 15013702378</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>WeChat: +86 18612518271</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-navigation">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li class="nav-dropdown">
+                        <a href="/products/">Products <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></li>
+                            <li><a href="/products/film-capacitors/">Film Capacitors</a></li>
+                            <li><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></li>
+                            <li><a href="/products/protection-devices/">Protection Devices</a></li>
+                            <li><a href="/products/sensors/">Sensors</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li><a href="/support/">Support</a></li>
+                    <li class="current"><a href="/news/">News</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <div class="container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/">
+                        <span itemprop="name">Home</span>
+                    </a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/news/">
+                        <span itemprop="name">News</span>
+                    </a>
+                    <meta itemprop="position" content="2" />
+                </li>
+                <li class="current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">DC-Link Design for Photovoltaic Inverters</span>
+                    <meta itemprop="position" content="3" />
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- News Article -->
+    <section class="news-article">
+        <div class="container">
+            <article>
+                <header class="article-header">
+                    <h1>New Application Note: DC-Link Design for Photovoltaic Inverters</h1>
+                    <div class="article-meta">
+                        <div class="date">August 30, 2023</div>
+                        <div class="category">Technical Resource</div>
+                        <div class="author">By LiTong Application Engineering Team</div>
+                    </div>
+                </header>
+                
+                <div class="article-image">
+                    <img src="../assets/images/news-article-placeholder.jpg" alt="EPCOS DC-link Design for Photovoltaic Inverters" />
+                </div>
+                
+                <div class="article-content">
+                    <p>LiTong Electronics is pleased to announce the release of a comprehensive application note addressing DC-link design for photovoltaic inverter applications. This technical document provides detailed guidance for engineers designing reliable DC-link circuits using EPCOS components to address the unique challenges of solar power conversion systems.</p>
+                    
+                    <h2>Challenges in PV Inverter DC-Link Design</h2>
+                    <p>Photovoltaic inverters present unique challenges for DC-link design due to the wide variation in DC input voltage from solar panels, high ripple current from switching power conversion stages, and the requirement for long operational life in outdoor installations. The DC-link must effectively filter the switching ripple from the IGBTs while providing energy storage for power conversion.</p>
+                    
+                    <p>Additionally, PV inverters typically operate outdoors with minimal active cooling, subjecting components to temperature swings from -40°C to +85°C. The design life requirement of 20+ years in harsh environmental conditions adds another layer of complexity to DC-link component selection.</p>
+                    
+                    <p>Traditional DC-link approaches using only aluminum electrolytic capacitors may not provide optimal performance in high-efficiency PV inverters due to the high switching frequencies required for improved power density and reduced magnetics size.</p>
+                    
+                    <h2>EPCOS Hybrid DC-Link Solution</h2>
+                    <p>The new application note presents a hybrid DC-link solution that leverages both high-ripple current film capacitors and long-life aluminum electrolytic capacitors. This approach utilizes the strengths of each technology:</p>
+                    
+                    <ul>
+                        <li>High-ripple current film capacitors handle the high-frequency switching ripple</li>
+                        <li>Aluminum electrolytic capacitors provide the bulk energy storage needed for power conversion</li>
+                        <li>Combined solution achieves optimal performance and reliability</li>
+                    </ul>
+                    
+                    <p>Specifically, the application note recommends using EPCOS B32673 series high dv/dt film capacitors for high-frequency ripple handling, paired with B43740 series long-life aluminum electrolytic capacitors for bulk energy storage. This combination provides excellent performance while meeting the stringent reliability requirements of PV installations.</p>
+                    
+                    <h2>Technical Implementation Guidelines</h2>
+                    <p>The application note includes detailed technical guidelines for implementing the recommended DC-link design:</p>
+                    
+                    <h3>Capacitance Sizing</h3>
+                    <p>For a typical 5kW PV inverter with a 400V DC bus operating at 16kHz switching frequency, the recommended approach includes:</p>
+                    
+                    <ul>
+                        <li>High-frequency film capacitors: 2.2µF B32673 series (minimum)</li>
+                        <li>Bulk energy storage: 4700µF B43740 series aluminum electrolytic</li>
+                        <li>Combined ripple current capability: Calculated based on inverter power and efficiency</li>
+                    </ul>
+                    
+                    <p>The total capacitance should be sized to limit the AC ripple voltage across the DC-link to less than 3% of the DC voltage. The application note includes detailed calculation procedures for different inverter topologies and power levels.</p>
+                    
+                    <h3>Thermal Considerations</h3>
+                    <p>Thermal management is critical for achieving the required lifecycle in PV applications. The application note provides guidelines for:</p>
+                    
+                    <ul>
+                        <li>Heat dissipation calculations considering ripple current losses</li>
+                        <li>Placement of components for optimal cooling</li>
+                        <li>Thermal derating procedures for extended life</li>
+                        <li>Layout recommendations to minimize thermal resistance</li>
+                    </ul>
+                    
+                    <h2>Performance Benefits</h2>
+                    <p>The EPCOS hybrid DC-link solution offers several performance benefits:</p>
+                    
+                    <h3>Extended Operational Life</h3>
+                    <p>By reducing the ripple current stress on the aluminum electrolytic capacitors through the use of film capacitors for high-frequency ripple handling, the hybrid approach achieves 25+ year operational life in typical PV environments. The film capacitors' self-healing properties also enhance overall system reliability.</p>
+                    
+                    <h3>High Efficiency</h3>
+                    <p>Ultra-low ESR components minimize losses in both the film and aluminum electrolytic capacitors. The B32673 series film capacitors have ESR values below 30 mΩ at operating frequencies, while the B43740 series aluminum electrolytics offer among the lowest ESR values in their class.</p>
+                    
+                    <h3>Compact Design</h3>
+                    <p>The optimized component selection allows for a more compact DC-link implementation compared to using only aluminum electrolytic capacitors. The film capacitors' high ripple current capability means fewer parallel devices are needed to handle the ripple.</p>
+                    
+                    <h2>Reliability Considerations</h2>
+                    <p>The application note addresses critical reliability factors in PV applications:</p>
+                    
+                    <ul>
+                        <li>Component selection for outdoor environmental conditions</li>
+                        <li>Redundancy approaches for critical applications</li>
+                        <li>Fault tolerance design for continued operation</li>
+                        <li>Monitoring and diagnostic capabilities</li>
+                    </ul>
+                    
+                    <p>Special attention is paid to the end-of-life performance of the DC-link components and design approaches to maintain inverter operation as components age. The application note includes failure mode analysis and mitigation strategies.</p>
+                    
+                    <h2>Design Resources</h2>
+                    <p>The complete application note includes:</p>
+                    
+                    <ul>
+                        <li>Detailed DC-link design calculations and examples</li>
+                        <li>Component selection tables for different power levels</li>
+                        <li>Layout guidelines for optimal performance and reliability</li>
+                        <li>Simulation models for design verification</li>
+                        <li>Test procedures for validation</li>
+                    </ul>
+                    
+                    <p>Supplementary resources include SPICE models for EPCOS components, MATLAB/Simulink simulation examples, and design spreadsheets for automated calculations.</p>
+                    
+                    <h2>Accessing the Application Note</h2>
+                    <p>The complete "DC-Link Design for Photovoltaic Inverters" application note is available through our technical resources section. The document includes circuit schematics, design equations, component selection guides, and practical implementation examples.</p>
+                    
+                    <p>For additional technical support with your PV inverter design, our application engineering team is available to discuss your specific requirements and provide customized design recommendations.</p>
+                </div>
+                
+                <div class="article-footer">
+                    <div class="tags">
+                        <span class="tag">EPCOS</span>
+                        <span class="tag">Application Note</span>
+                        <span class="tag">DC-link</span>
+                        <span class="tag">Photovoltaic Inverter</span>
+                        <span class="tag">Solar Power</span>
+                    </div>
+                    
+                    <div class="share-buttons">
+                        <h4>Share this article:</h4>
+                        <a href="#" class="share-btn">LinkedIn</a>
+                        <a href="#" class="share-btn">Twitter</a>
+                        <a href="#" class="share-btn">Facebook</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2>Related Articles</h2>
+            <div class="news-grid">
+                <article class="news-card">
+                    <img src="../assets/images/news-article-placeholder.jpg" alt="EPCOS Releases New High-Temperature Capacitors" />
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="date">October 15, 2023</span>
+                            <span class="category">Product Release</span>
+                        </div>
+                        <h3><a href="news1.html">EPCOS Releases New Generation of High-Temperature Capacitors</a></h3>
+                        <p>New series designed for extreme temperature applications in automotive and industrial markets.</p>
+                        <a href="news1.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <img src="../assets/images/news-article-placeholder.jpg" alt="LiTong Achieves TDK-EPCOS Platinum Distributor Status" />
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="date">September 22, 2023</span>
+                            <span class="category">Company Update</span>
+                        </div>
+                        <h3><a href="news2.html">LiTong Achieves TDK-EPCOS Platinum Distributor Status</a></h3>
+                        <p>Recognition for outstanding sales performance and technical support capabilities.</p>
+                        <a href="news2.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="news-card">
+                    <img src="../assets/images/news-article-placeholder.jpg" alt="EPCOS Expands Film Capacitor Portfolio" />
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="date">July 18, 2023</span>
+                            <span class="category">Product Update</span>
+                        </div>
+                        <h3><a href="news4.html">EPCOS Expands Film Capacitor Portfolio for Automotive Applications</a></h3>
+                        <p>New series of AEC-Q200 qualified film capacitors designed to meet automotive requirements.</p>
+                        <a href="news4.html" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Subscription -->
+    <section class="newsletter-signup">
+        <div class="container">
+            <h3>Stay Updated on EPCOS News</h3>
+            <div class="signup-content">
+                <p>Subscribe to our newsletter to receive notifications about new product releases, technical resources, and industry insights directly in your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LiTong Electronics</h3>
+                    <p>EPCOS Authorized Distributor</p>
+                    <p>Global Leader in Passive Components</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/products/">Products</a></li>
+                        <li><a href="/solutions/">Solutions</a></li>
+                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Global Offices</h4>
+                    <ul>
+                        <li>Hong Kong: 5/F, Green 18, 7 Science Park East Avenue</li>
+                        <li>USA: 1776 K St NW, Washington, D.C.</li>
+                        <li>Germany: Potsdamer Platz 1, 10785 Berlin</li>
+                        <li>Japan: Marunouchi Park Building, 2-6-1 Marunouchi, Tokyo</li>
+                        <li>India: Worldmark 1, Aerocity, New Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@elec-distributor.com</li>
+                        <li>WhatsApp: +86 15013702378</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Phone: +852 1234 5678</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LiTong Electronics. EPCOS is a registered trademark of TDK Corporation. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="contact-item">
+            <a href="https://wa.me/8615013702378" target="_blank">📱 WhatsApp</a>
+        </div>
+        <div class="contact-item">
+            <a href="#" onclick="showWeChatQR()">💬 WeChat</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

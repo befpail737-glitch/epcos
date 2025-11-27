@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Failure Analysis - EPCOS Distributor Technical Support</title>
+    <meta name="description" content="EPCOS failure analysis guide covering component failure modes, root cause analysis, and preventive measures for capacitors, inductors, and protection devices.">
+    <meta name="keywords" content="failure analysis, component failure, root cause analysis, capacitor failure, inductor failure, protection device failure">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Failure Analysis - EPCOS Distributor Technical Support">
+    <meta property="og:description" content="EPCOS failure analysis guide covering component failure modes, root cause analysis, and preventive measures for capacitors, inductors, and protection devices.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://epcos.elec-distributor.com/support/failure-analysis.html">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Failure Analysis - EPCOS Distributor Technical Support",
+        "description": "EPCOS failure analysis guide covering component failure modes, root cause analysis, and preventive measures for capacitors, inductors, and protection devices.",
+        "author": {
+            "@type": "Organization",
+            "name": "LiTong Electronics"
+        },
+        "datePublished": "2023-10-27",
+        "dateModified": "2023-10-27"
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="/">EPCOS Distributor</a></h1>
+                    <p>LiTong - TDK-EPCOS Authorized Agent</p>
+                </div>
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>info@elec-distributor.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: +86 15013702378</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>WeChat: +86 18612518271</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-navigation">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li class="nav-dropdown">
+                        <a href="/products/">Products <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></li>
+                            <li><a href="/products/film-capacitors/">Film Capacitors</a></li>
+                            <li><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></li>
+                            <li><a href="/products/protection-devices/">Protection Devices</a></li>
+                            <li><a href="/products/sensors/">Sensors</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li class="current"><a href="/support/">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <div class="container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/">
+                        <span itemprop="name">Home</span>
+                    </a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/support/">
+                        <span itemprop="name">Support</span>
+                    </a>
+                    <meta itemprop="position" content="2" />
+                </li>
+                <li class="current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">Failure Analysis</span>
+                    <meta itemprop="position" content="3" />
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Support Overview -->
+    <section class="support-overview">
+        <div class="container">
+            <h1>Failure Analysis Guide</h1>
+            <div class="support-intro">
+                <div class="intro-text">
+                    <p>This comprehensive guide provides systematic approaches to identifying, diagnosing, and analyzing component failures in EPCOS products. Learn to recognize failure modes, understand root causes, and implement preventive measures to ensure component reliability. This guide covers analytical techniques, failure mode classification, and corrective actions for capacitors, inductors, protection devices, and sensors.</p>
+                </div>
+                
+                <div class="intro-image">
+                    <img src="../assets/images/failure-analysis-placeholder.jpg" alt="EPCOS Failure Analysis Guide" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Failure Analysis Categories -->
+    <section class="analysis-categories">
+        <div class="container">
+            <h2>Component Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <h3>Aluminum Electrolytic Capacitors</h3>
+                    <p>Analysis of failure modes in aluminum electrolytic capacitors including dry-out, corrosion, and valve action degradation.</p>
+                    <ul>
+                        <li>Electrolyte evaporation</li>
+                        <li>Valve action deterioration</li>
+                        <li>Electrode corrosion</li>
+                        <li>Seal degradation</li>
+                    </ul>
+                    <a href="#aluminum-electrolytic" class="btn btn-outline">Analyze Failures</a>
+                </div>
+                
+                <div class="category-card">
+                    <h3>Film Capacitors</h3>
+                    <p>Analysis of failure modes in film capacitors including dielectric degradation and contact issues.</p>
+                    <ul>
+                        <li>Dielectric aging</li>
+                        <li>Partial discharge damage</li>
+                        <li>Metallization failure</li>
+                        <li>Thermal stress cracking</li>
+                    </ul>
+                    <a href="#film-capacitors" class="btn btn-outline">Analyze Failures</a>
+                </div>
+                
+                <div class="category-card">
+                    <h3>Inductors & Magnetic Components</h3>
+                    <p>Analysis of magnetic component failures including core degradation and thermal issues.</p>
+                    <ul>
+                        <li>Core saturation effects</li>
+                        <li>Winding insulation breakdown</li>
+                        <li>Thermal degradation</li>
+                        <li>Electromagnetic interference</li>
+                    </ul>
+                    <a href="#inductors" class="btn btn-outline">Analyze Failures</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aluminum Electrolytic Analysis -->
+    <section class="failure-analysis" id="aluminum-electrolytic">
+        <div class="container">
+            <h2>Aluminum Electrolytic Capacitor Failure Analysis</h2>
+            
+            <div class="analysis-content">
+                <h3>Common Failure Modes</h3>
+                <div class="mode-grid">
+                    <div class="mode-card">
+                        <h4>Electrolyte Evaporation (Dry-Out)</h4>
+                        <p><strong>Description:</strong> Loss of electrolyte through seals or other pathways causing increased ESR and capacitance drop.</p>
+                        <p><strong>Causes:</strong> High operating temperature, age, poor sealing</p>
+                        <p><strong>Symptoms:</strong> Increased ESR, reduced capacitance, elevated operating temperature</p>
+                        <p><strong>Visual Signs:</strong> Venting, bulging case, corrosion</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Valve Action Deterioration</h4>
+                        <p><strong>Description:</strong> Breakdown of the self-healing mechanism that normally repairs dielectric damage.</p>
+                        <p><strong>Causes:</strong> Reverse voltage, ripple current stress, contamination</p>
+                        <p><strong>Symptoms:</strong> Increased leakage current, thermal runaway potential</p>
+                        <p><strong>Visual Signs:</strong> Venting, electrolyte leakage</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Anodic Oxide Degradation</h4>
+                        <p><strong>Description:</strong> Breakdown of the aluminum oxide dielectric layer.</p>
+                        <p><strong>Causes:</strong> Overvoltage, temperature stress, aging</p>
+                        <p><strong>Symptoms:</strong> Decreased breakdown voltage, increased leakage current</p>
+                        <p><strong>Visual Signs:</strong> Possible short circuit, electrolyte leakage</p>
+                    </div>
+                </div>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="root-cause-section">
+                    <h4>Environmental Factors</h4>
+                    <ul>
+                        <li><strong>Temperature:</strong> Operating above rated temperature significantly accelerates failure</li>
+                        <li><strong>Humidity:</strong> Moisture ingress can accelerate electrolyte degradation</li>
+                        <li><strong>Vibration:</strong> Can cause mechanical stress and internal connection damage</li>
+                        <li><strong>Atmosphere:</strong> Corrosive environments can affect terminals and seals</li>
+                    </ul>
+
+                    <h4>Electrical Stress Factors</h4>
+                    <ul>
+                        <li><strong>DC Bias:</strong> Operating close to rated voltage reduces reliability</li>
+                        <li><strong>AC Ripple:</strong> High ripple current generates heat and accelerates aging</li>
+                        <li><strong>Reverse Voltage:</strong> Even small reverse voltages can damage the oxide layer</li>
+                        <li><strong>Surge Current:</strong> High inrush currents can cause thermal damage</li>
+                    </ul>
+                </div>
+
+                <h3>Diagnostic Methods</h3>
+                <div class="diagnostic-grid">
+                    <div class="diagnostic-card">
+                        <h4>Electrical Testing</h4>
+                        <ul>
+                            <li>Capacitance and ESR measurements</li>
+                            <li>Leakage current testing</li>
+                            <li>I-V curve analysis</li>
+                            <li>Reversal voltage testing</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Physical Inspection</h4>
+                        <ul>
+                            <li>Visual examination for bulging, leaks, or corrosion</li>
+                            <li>Terminal integrity assessment</li>
+                            <li>Case condition evaluation</li>
+                            <li>Marking legibility verification</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Thermal Analysis</h4>
+                        <ul>
+                            <li>Operating temperature measurement</li>
+                            <li>Thermal imaging</li>
+                            <li>Thermal resistance determination</li>
+                            <li>Calorimetric analysis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Prevention Strategies</h3>
+                <div class="prevention-grid">
+                    <div class="prevention-card">
+                        <h4>Design Considerations</h4>
+                        <ul>
+                            <li>Temperature derating (operate below 85% of rated temperature)</li>
+                            <li>Voltage derating (use 80% of rated voltage)</li>
+                            <li>Adequate ripple current capability</li>
+                            <li>Proper PCB layout for thermal management</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="prevention-card">
+                        <h4>Application Guidelines</h3>
+                        <ul>
+                            <li>Ensure correct polarity during installation</li>
+                            <li>Avoid excessive inrush currents</li>
+                            <li>Provide adequate cooling for high-power applications</li>
+                            <li>Consider redundancy for critical applications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Film Capacitor Analysis -->
+    <section class="failure-analysis" id="film-capacitors">
+        <div class="container">
+            <h2>Film Capacitor Failure Analysis</h2>
+            
+            <div class="analysis-content">
+                <h3>Common Failure Modes</h3>
+                <div class="mode-grid">
+                    <div class="mode-card">
+                        <h4>Dielectric Aging</h4>
+                        <p><strong>Description:</strong> Gradual degradation of the film dielectric over time, affecting electrical properties.</p>
+                        <p><strong>Causes:</strong> High temperature, high voltage, ionizing radiation</p>
+                        <p><strong>Symptoms:</strong> Gradual capacitance loss, increased loss tangent</p>
+                        <p><strong>Visual Signs:</strong> Usually no visible signs initially</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Partial Discharge Degradation</h4>
+                        <p><strong>Description:</strong> Ionization in gas voids causes progressive damage to the dielectric.</p>
+                        <p><strong>Causes:</strong> AC operation, high dV/dt, insufficient impregnation</p>
+                        <p><strong>Symptoms:</strong> Gradual increase in dissipation factor, eventual failure</p>
+                        <p><strong>Visual Signs:</strong> Carbon tracks, discoloration</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Metallization Burn-Out</h4>
+                        <p><strong>Description:</strong> Local melting of metallization layer due to excessive energy.</p>
+                        <p><strong>Causes:</strong> High surge currents, poor contact with metallization</p>
+                        <p><strong>Symptoms:</strong> Increased ESR, capacitance loss</p>
+                        <p><strong>Visual Signs:</strong> Burn spots, metallization damage</p>
+                    </div>
+                </div>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="root-cause-section">
+                    <h4>Application-Specific Factors</h4>
+                    <ul>
+                        <li><strong>AC Stress:</strong> Film capacitors in AC applications experience more stress than DC</li>
+                        <li><strong>Frequency:</strong> Higher frequencies can cause dielectric heating</li>
+                        <li><strong>dV/dt Rating:</strong> Exceeding rated rate of voltage change</li>
+                        <li><strong>Surge Handling:</strong> Repeated high-energy surges</li>
+                    </ul>
+
+                    <h4>Manufacturing Quality Factors</h4>
+                    <ul>
+                        <li><strong>Void Density:</strong> Gas voids allow partial discharges</li>
+                        <li><strong>Electrode Thickness:</strong> Insufficient thickness affects self-healing</li>
+                        <li><strong>Termination Quality:</strong> Poor connection increases ESR</li>
+                        <li><strong>Moisture Ingress:</strong> Can accelerate degradation</li>
+                    </ul>
+                </div>
+
+                <h3>Diagnostic Methods</h3>
+                <div class="diagnostic-grid">
+                    <div class="diagnostic-card">
+                        <h4>Electrical Characterization</h4>
+                        <ul>
+                            <li>Capacitance and dissipation factor measurement</li>
+                            <li>Insulation resistance testing</li>
+                            <li>Partial discharge detection</li>
+                            <li>Dielectric strength verification</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Thermal Assessment</h4>
+                        <ul>
+                            <li>Thermal imaging for hot spots</li>
+                            <li>Temperature coefficient analysis</li>
+                            <li>Thermal aging simulation</li>
+                            <li>Hot-spot temperature measurement</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Structural Examination</h4>
+                        <ul>
+                            <li>Capacitor case integrity check</li>
+                            <li>Lead termination inspection</li>
+                            <li>Dielectric visual examination</li>
+                            <li>Metallization layer analysis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Prevention Strategies</h3>
+                <div class="prevention-grid">
+                    <div class="prevention-card">
+                        <h4>Selection Guidelines</h4>
+                        <ul>
+                            <li>Choose appropriate dielectric material for application</li>
+                            <li>Proper voltage and frequency derating</li>
+                            <li>Consider dv/dt requirements for switching applications</li>
+                            <li>Ensure self-healing properties are adequate</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="prevention-card">
+                        <h4>Installation Practices</h3>
+                        <ul>
+                            <li>Proper orientation for liquid-cooled applications</li>
+                            <li>Adequate spacing for thermal management</li>
+                            <li>Secure mounting to prevent vibration stress</li>
+                            <li>Proper terminal connections</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inductor Analysis -->
+    <section class="failure-analysis" id="inductors">
+        <div class="container">
+            <h2>Inductor & Magnetic Component Failure Analysis</h2>
+            
+            <div class="analysis-content">
+                <h3>Common Failure Modes</h3>
+                <div class="mode-grid">
+                    <div class="mode-card">
+                        <h4>Winding Insulation Breakdown</h4>
+                        <p><strong>Description:</strong> Deterioration of wire insulation leading to short circuits.</p>
+                        <p><strong>Causes:</strong> Thermal stress, mechanical stress, corona discharge</p>
+                        <p><strong>Symptoms:</strong> Shorted turns, reduced inductance, increased losses</p>
+                        <p><strong>Visual Signs:</strong> Burn marks, charred insulation, discoloration</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Core Saturation</h4>
+                        <p><strong>Description:</strong> Operating magnetic flux exceeds saturation point causing inductance drop.</p>
+                        <p><strong>Causes:</strong> Excessive DC bias, high peak currents, incorrect core material</p>
+                        <p><strong>Symptoms:</strong> Distorted current waveform, increased losses, overheating</p>
+                        <p><strong>Visual Signs:</strong> Often no visual signs initially</p>
+                    </div>
+                    
+                    <div class="mode-card">
+                        <h4>Thermal Degradation</h4>
+                        <p><strong>Description:</strong> Heat-induced damage to insulation, core, or bonding materials.</p>
+                        <p><strong>Causes:</strong> High current density, inadequate cooling, environmental temperature</p>
+                        <p><strong>Symptoms:</strong> Increased resistance, mechanical degradation, parameter drift</p>
+                        <p><strong>Visual Signs:</strong> Discoloration, cracking, delamination</p>
+                    </div>
+                </div>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="root-cause-section">
+                    <h4>Electrical Stress Factors</h4>
+                    <ul>
+                        <li><strong>Current Density:</strong> High current in small wires generates heat</li>
+                        <li><strong>Current Waveform:</strong> Harmonic content affects effective current</li>
+                        <li><strong>DC Bias:</strong> Affects core permeability and saturation</li>
+                        <li><strong>Frequency:</strong> Determines skin effect and core losses</li>
+                    </ul>
+
+                    <h4>Thermal and Environmental Factors</h4>
+                    <ul>
+                        <li><strong>Ambient Temperature:</strong> Higher temperature accelerates aging</li>
+                        <li><strong>Cooling:</strong> Inadequate heat removal increases operating temperature</li>
+                        <li><strong>Vibration:</strong> Can cause mechanical fatigue of windings</li>
+                        <li><strong>Humidity:</strong> May affect insulation resistance and core properties</li>
+                    </ul>
+                </div>
+
+                <h3>Diagnostic Methods</h3>
+                <div class="diagnostic-grid">
+                    <div class="diagnostic-card">
+                        <h4>Electrical Testing</h4>
+                        <ul>
+                            <li>Inductance measurement over frequency range</li>
+                            <li>DC resistance measurement</li>
+                            <li>Insulation resistance testing</li>
+                            <li>Q-factor measurement</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Thermal Assessment</h4>
+                        <ul>
+                            <li>Operating temperature measurement</li>
+                            <li>Thermal imaging of hot spots</li>
+                            <li>Thermal resistance determination</li>
+                            <li>Ambient temperature monitoring</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="diagnostic-card">
+                        <h4>Magnetic Property Analysis</h4>
+                        <ul>
+                            <li>Permeability measurement</li>
+                            <li>Hysteresis loop analysis</li>
+                            <li>Core loss measurement</li>
+                            <li>Flux density saturation points</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Prevention Strategies</h3>
+                <div class="prevention-grid">
+                    <div class="prevention-card">
+                        <h4>Design Considerations</h4>
+                        <ul>
+                            <li>Appropriate wire gauge for current requirements</li>
+                            <li>Proper core selection for operating conditions</li>
+                            <li>Adequate cooling provisions</li>
+                            <li>Safety margins for saturation</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="prevention-card">
+                        <h4>Application Guidelines</h3>
+                        <ul>
+                            <li>Current limiting to prevent saturation</li>
+                            <li>Adequate thermal management</li>
+                            <li>Proper mounting to minimize vibration</li>
+                            <li>Environmental protection measures</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Process -->
+    <section class="analysis-process">
+        <div class="container">
+            <h2>Failure Analysis Process</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Initial Assessment</h3>
+                    <p>Document the failure mode and gather application information</p>
+                    <ul>
+                        <li>Failure symptoms and history</li>
+                        <li>Operating conditions and environment</li>
+                        <li>Installation and usage timeline</li>
+                        <li>Previous maintenance or repairs</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Visual Inspection</h3>
+                    <p>Examine the component for obvious signs of failure</p>
+                    <ul>
+                        <li>Physical damage or deformation</li>
+                        <li>Discoloration or burning</li>
+                        <li>Leakage or corrosion</li>
+                        <li>Mounting or connection issues</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Electrical Testing</h3>
+                    <p>Measure key electrical parameters to quantify the failure</p>
+                    <ul>
+                        <li>Capacitance/inductance measurement</li>
+                        <li>ESR/resistance assessment</li>
+                        <li>Insulation resistance</li>
+                        <li>Dielectric strength testing</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Root Cause Investigation</h3>
+                    <p>Determine the underlying cause of the failure</p>
+                    <ul>
+                        <li>Electrical overstress analysis</li>
+                        <li>Environmental stress evaluation</li>
+                        <li>Application mismatch assessment</li>
+                        <li>Manufacturing quality review</li>
+                    </ul>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Corrective Action</h3>
+                    <p>Recommend solutions to prevent future failures</p>
+                    <ul>
+                        <li>Component redesign if necessary</li>
+                        <li>Application modifications</li>
+                        <li>Process changes</li>
+                        <li>Enhanced monitoring procedures</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EPCOS Component Solutions -->
+    <section class="component-solutions">
+        <div class="container">
+            <h2>EPCOS Component Solutions</h2>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <h3>Enhanced Reliability Products</h3>
+                    <p>EPCOS products designed for harsh operating conditions:</p>
+                    <ul>
+                        <li>B43740 series for high-ripple applications</li>
+                        <li>B43741 series for extended life requirements</li>
+                        <li>B78105 series for harsh industrial environments</li>
+                        <li>Automotive-qualified components for demanding applications</li>
+                    </ul>
+                    <a href="/products/" class="btn btn-outline">Explore Products</a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>Design Guidelines</h3>
+                    <p>Proper application techniques to maximize component life:</p>
+                    <ul>
+                        <li>Voltage and current derating guidelines</li>
+                        <li>Thermal management recommendations</li>
+                        <li>Mounting and handling best practices</li>
+                        <li>Circuit design recommendations</li>
+                    </ul>
+                    <a href="/support/application-notes.html" class="btn btn-outline">View Guidelines</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Resources -->
+    <section class="technical-resources">
+        <div class="container">
+            <h2>Related Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>Life Prediction Models</h3>
+                    <p>Methods for predicting component life under specific application conditions</p>
+                    <a href="/support/application-notes.html" class="btn btn-outline">View Models</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Stress Testing Procedures</h3>
+                    <p>Guidelines for accelerated life testing and stress screening</p>
+                    <a href="/support/application-notes.html" class="btn btn-outline">View Procedures</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Field Return Analysis</h3>
+                    <p>Process for analyzing components returned from field applications</p>
+                    <a href="#" class="btn btn-outline">View Process</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need Failure Analysis Support?</h2>
+            <p>Our technical experts can help analyze your component failures and recommend solutions</p>
+            <div class="cta-buttons">
+                <a href="/contact/" class="btn btn-primary">Contact FAE</a>
+                <a href="/contact/" class="btn btn-secondary">Submit Sample for Analysis</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LiTong Electronics</h3>
+                    <p>EPCOS Authorized Distributor</p>
+                    <p>Global Leader in Passive Components</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/products/">Products</a></li>
+                        <li><a href="/solutions/">Solutions</a></li>
+                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Global Offices</h4>
+                    <ul>
+                        <li>Hong Kong: 5/F, Green 18, 7 Science Park East Avenue</li>
+                        <li>USA: 1776 K St NW, Washington, D.C.</li>
+                        <li>Germany: Potsdamer Platz 1, 10785 Berlin</li>
+                        <li>Japan: Marunouchi Park Building, 2-6-1 Marunouchi, Tokyo</li>
+                        <li>India: Worldmark 1, Aerocity, New Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@elec-distributor.com</li>
+                        <li>WhatsApp: +86 15013702378</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Phone: +852 1234 5678</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LiTong Electronics. EPCOS is a registered trademark of TDK Corporation. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="contact-item">
+            <a href="https://wa.me/8615013702378" target="_blank">📱 WhatsApp</a>
+        </div>
+        <div class="contact-item">
+            <a href="#" onclick="showWeChatQR()">💬 WeChat</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e8eaf6"/>
+  <rect x="50" y="50" width="500" height="300" fill="#c5cae9" stroke="#3f51b5" stroke-width="2"/>
+  
+  <!-- Laptop representation for design tools -->
+  <rect x="200" y="150" width="200" height="120" fill="#424242" stroke="#212121" stroke-width="2" rx="8"/>
+  <rect x="200" y="145" width="200" height="10" fill="#616161" rx="3"/>
+  <rect x="220" y="170" width="160" height="80" fill="#2196f3" rx="4"/>
+  <rect x="230" y="180" width="140" height="60" fill="#e3f2fd" rx="2"/>
+  
+  <!-- Graph representation -->
+  <polyline points="240,230 260,200 280,210 300,190 320,205 340,185" fill="none" stroke="#0033A0" stroke-width="3"/>
+  <line x1="240" y1="235" x2="240" y2="185" stroke="#4a148c" stroke-width="1"/>
+  <line x1="240" y1="235" x2="340" y2="235" stroke="#4a148c" stroke-width="1"/>
+  
+  <!-- Calculator representation -->
+  <rect x="100" y="280" width="120" height="80" fill="#757575" stroke="#424242" stroke-width="2" rx="6"/>
+  <rect x="110" y="290" width="100" height="20" fill="#bdbdbd" rx="3"/>
+  <rect x="110" y="315" width="20" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="140" y="315" width="20" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="170" y="315" width="20" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="110" y="340" width="20" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="140" y="340" width="20" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="170" y="340" width="20" height="15" fill="#66bb6a" rx="2"/>
+  
+  <!-- Chart representation -->
+  <rect x="380" y="280" width="120" height="80" fill="#90a4ae" stroke="#546e7a" stroke-width="2" rx="6"/>
+  <rect x="395" y="300" width="15" height="40" fill="#0033A0" rx="2"/>
+  <rect x="415" y="290" width="15" height="50" fill="#0033A0" rx="2"/>
+  <rect x="435" y="310" width="15" height="30" fill="#0033A0" rx="2"/>
+  <rect x="455" y="295" width="15" height="45" fill="#0033A0" rx="2"/>
+  
+  <!-- Title text -->
+  <text x="300" y="100" font-family="Arial, sans-serif" font-size="20" fill="#1a237e" text-anchor="middle" dominant-baseline="middle">
+    DESIGN TOOLS AND SIMULATION MODELS
+  </text>
+  
+  <text x="300" y="380" font-family="Arial, sans-serif" font-size="16" fill="#283593" text-anchor="middle" dominant-baseline="middle">
+    Interactive Design Tools for EPCOS Components
+  </text>
+  
+  <!-- Label text -->
+  <text x="250" y="255" font-family="Arial, sans-serif" font-size="12" fill="#1a237e" text-anchor="middle" dominant-baseline="middle">
+    PARAMETER CALCULATOR
+  </text>
+  <text x="160" y="375" font-family="Arial, sans-serif" font-size="12" fill="#1a237e" text-anchor="middle" dominant-baseline="middle">
+    LIFE ESTIMATOR
+  </text>
+  <text x="440" y="375" font-family="Arial, sans-serif" font-size="12" fill="#1a237e" text-anchor="middle" dominant-baseline="middle">
+    SIMULATION MODEL
+  </text>
+</svg>

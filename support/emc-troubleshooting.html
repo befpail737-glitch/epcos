@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMC Troubleshooting - EPCOS Distributor Technical Support</title>
+    <meta name="description" content="EPCOS EMC troubleshooting guide covering EMI/RFI issues, conducted emissions, radiated emissions, and ESD immunity problems with solutions.">
+    <meta name="keywords" content="EMC troubleshooting, EMI troubleshooting, RFI troubleshooting, conducted emissions, radiated emissions, ESD immunity, EMI solutions">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="EMC Troubleshooting - EPCOS Distributor Technical Support">
+    <meta property="og:description" content="EPCOS EMC troubleshooting guide covering EMI/RFI issues, conducted emissions, radiated emissions, and ESD immunity problems with solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://epcos.elec-distributor.com/support/emc-troubleshooting.html">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "EMC Troubleshooting - EPCOS Distributor Technical Support",
+        "description": "EPCOS EMC troubleshooting guide covering EMI/RFI issues, conducted emissions, radiated emissions, and ESD immunity problems with solutions.",
+        "author": {
+            "@type": "Organization",
+            "name": "LiTong Electronics"
+        },
+        "datePublished": "2023-10-27",
+        "dateModified": "2023-10-27"
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="/">EPCOS Distributor</a></h1>
+                    <p>LiTong - TDK-EPCOS Authorized Agent</p>
+                </div>
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>info@elec-distributor.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: +86 15013702378</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>WeChat: +86 18612518271</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-navigation">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li class="nav-dropdown">
+                        <a href="/products/">Products <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></li>
+                            <li><a href="/products/film-capacitors/">Film Capacitors</a></li>
+                            <li><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></li>
+                            <li><a href="/products/protection-devices/">Protection Devices</a></li>
+                            <li><a href="/products/sensors/">Sensors</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li class="current"><a href="/support/">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <div class="container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/">
+                        <span itemprop="name">Home</span>
+                    </a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/support/">
+                        <span itemprop="name">Support</span>
+                    </a>
+                    <meta itemprop="position" content="2" />
+                </li>
+                <li class="current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">EMC Troubleshooting</span>
+                    <meta itemprop="position" content="3" />
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Support Overview -->
+    <section class="support-overview">
+        <div class="container">
+            <h1>EMC Troubleshooting Guide</h1>
+            <div class="support-intro">
+                <div class="intro-text">
+                    <p>This comprehensive guide provides systematic approaches to identifying, diagnosing, and resolving electromagnetic compatibility (EMC) issues. Learn how to effectively troubleshoot conducted emissions, radiated emissions, and immunity problems using EPCOS components as solutions. This guide covers measurement techniques, problem diagnosis, and practical solutions for common EMC challenges.</p>
+                </div>
+                
+                <div class="intro-image">
+                    <img src="../assets/images/emc-troubleshooting-placeholder.jpg" alt="EMC Troubleshooting Guide" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Categories -->
+    <section class="problem-categories">
+        <div class="container">
+            <h2>Common EMC Problems</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <h3>Conducted Emissions</h3>
+                    <p>Unwanted signals traveling along cables or power lines that exceed regulatory limits.</p>
+                    <ul>
+                        <li>Differential mode emissions</li>
+                        <li>Common mode emissions</li>
+                        <li>Power supply harmonics</li>
+                        <li>Switching noise coupling</li>
+                    </ul>
+                    <a href="#conducted-emissions" class="btn btn-outline">Learn More</a>
+                </div>
+                
+                <div class="category-card">
+                    <h3>Radiated Emissions</h3>
+                    <p>Unwanted electromagnetic energy radiated from equipment exceeding regulatory limits.</p>
+                    <ul>
+                        <li>Harmonics from switching circuits</li>
+                        <li>Loop antenna radiation</li>
+                        <li>Cable harness emissions</li>
+                        <li>Aperture radiation</li>
+                    </ul>
+                    <a href="#radiated-emissions" class="btn btn-outline">Learn More</a>
+                </div>
+                
+                <div class="category-card">
+                    <h3>Immunity Issues</h3>
+                    <p>Equipment malfunction or degradation due to external electromagnetic disturbances.</p>
+                    <ul>
+                        <li>ESD (Electrostatic Discharge)</li>
+                        <li>EFT (Electrical Fast Transient)</li>
+                        <li>Surge immunity</li>
+                        <li>Radiated RF immunity</li>
+                    </ul>
+                    <a href="#immunity-issues" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conducted Emissions Section -->
+    <section class="troubleshooting-section" id="conducted-emissions">
+        <div class="container">
+            <h2>Conducted Emissions Troubleshooting</h2>
+            
+            <div class="troubleshooting-content">
+                <h3>Problem Identification</h3>
+                <p>Conducted emissions issues typically manifest as:</p>
+                <ul>
+                    <li>Failures during pre-compliance or formal EMC testing</li>
+                    <li>Spikes appearing in the 150kHz to 30MHz range</li>
+                    <li>Exceeding the CISPR or FCC limits</li>
+                    <li>Interference with other equipment on the same power lines</li>
+                </ul>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="analysis-grid">
+                    <div class="analysis-card">
+                        <h4>Switching Power Supplies</h4>
+                        <p>Common source of conducted emissions, especially around the switching frequency and harmonics.</p>
+                        <p><strong>Solutions:</strong> Add differential and common mode filtering, optimize switching frequency, improve layout.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Clock Circuits</h4>
+                        <p>Clock signals and harmonics can couple to power and I/O lines.</p>
+                        <p><strong>Solutions:</strong> Reduce clock slew rates, add ferrite beads, improve grounding.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Poor Filtering</h4>
+                        <p>Insufficient or incorrectly implemented EMI filters.</p>
+                        <p><strong>Solutions:</strong> Implement proper filter design, use EPCOS components.</p>
+                    </div>
+                </div>
+
+                <h3>Diagnosis Techniques</h3>
+                <div class="technique-list">
+                    <h4>Measurement Approach</h4>
+                    <ol>
+                        <li>Use a LISN (Line Impedance Stabilization Network) to measure emissions</li>
+                        <li>Identify frequency peaks in the spectrum</li>
+                        <li>Use a spectrum analyzer with appropriate detection (QP, AVG, PEAK)</li>
+                        <li>Compare with applicable standard limits</li>
+                    </ol>
+
+                    <h4>Source Location</h4>
+                    <ol>
+                        <li>Use a near-field probe to identify emission sources</li>
+                        <li>Temporarily disconnect modules to isolate sources</li>
+                        <li>Clamp current probes on cables to identify current paths</li>
+                        <li>Monitor signals with oscilloscope during operation</li>
+                    </ol>
+                </div>
+
+                <h3>Resolution Strategies</h3>
+                <div class="strategy-grid">
+                    <div class="strategy-card">
+                        <h4>Passive Filtering</h4>
+                        <p>Implement EPCOS capacitors and inductors for filtering:</p>
+                        <ul>
+                            <li>X-capacitors for differential mode filtering</li>
+                            <li>Y-capacitors for common mode filtering</li>
+                            <li>Common mode chokes for high impedance to common mode currents</li>
+                        </ul>
+                    </div>
+                    <div class="strategy-card">
+                        <h4>Layout Optimization</h3>
+                        <p>Improve PCB layout to reduce emissions:</p>
+                        <ul>
+                            <li>Shorten high di/dt loops</li>
+                            <li>Use ground planes effectively</li>
+                            <li>Separate sensitive circuits from switching circuits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Radiated Emissions Section -->
+    <section class="troubleshooting-section" id="radiated-emissions">
+        <div class="container">
+            <h2>Radiated Emissions Troubleshooting</h2>
+            
+            <div class="troubleshooting-content">
+                <h3>Problem Identification</h3>
+                <p>Radiated emissions issues typically manifest as:</p>
+                <ul>
+                    <li>Failures during 3m or 10m radiated emission tests</li>
+                    <li>Spikes at switching frequencies and harmonics</li>
+                    <li>Exceeding the radiated emission limits</li>
+                    <li>Interference with RF systems or receivers</li>
+                </ul>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="analysis-grid">
+                    <div class="analysis-card">
+                        <h4>Loop Antennas</h4>
+                        <p>Current loops on PCBs and interconnects act as radiating antennas.</p>
+                        <p><strong>Solutions:</strong> Minimize loop areas, use ground planes, route signals properly.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Cable Harnesses</h4>
+                        <p>I/O and power cables act as efficient antennas for high-frequency currents.</p>
+                        <p><strong>Solutions:</strong> Add common mode chokes and ferrite cores to cables.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Aperture Radiation</h4>
+                        <p>EM fields escaping through openings in the enclosure.</p>
+                        <p><strong>Solutions:</strong> Minimize openings, add gaskets, improve shielding.</p>
+                    </div>
+                </div>
+
+                <h3>Diagnosis Techniques</h3>
+                <div class="technique-list">
+                    <h4>Far Field Measurements</h4>
+                    <ol>
+                        <li>Perform measurements in an open field or semi-anechoic chamber</li>
+                        <li>Use calibrated antennas for different frequency ranges</li>
+                        <li>Measure in both horizontal and vertical polarizations</li>
+                        <li>Document results with respect to applicable limits</li>
+                    </ol>
+
+                    <h4>Near Field Measurements</h4>
+                    <ol>
+                        <li>Use near-field probes to identify emission sources</li>
+                        <li>Map emissions on the PCB and enclosure</li>
+                        <li>Correlate emissions with specific circuits or components</li>
+                        <li>Verify mitigation techniques before formal testing</li>
+                    </ol>
+                </div>
+
+                <h3>Resolution Strategies</h3>
+                <div class="strategy-grid">
+                    <div class="strategy-card">
+                        <h4>Shielding</h4>
+                        <p>Implement shielding to contain radiated emissions:</p>
+                        <ul>
+                            <li>Use metal enclosures with proper gaskets</li>
+                            <li>Apply conductive coatings to plastic enclosures</li>
+                            <li>Use shielded cables and connectors</li>
+                        </ul>
+                    </div>
+                    <div class="strategy-card">
+                        <h4>Cable Filtering</h4>
+                        <p>Reduce emissions from cables using EPCOS components:</p>
+                        <ul>
+                            <li>Common mode chokes on all signal lines</li>
+                            <li>Ferrite cores to attenuate common mode currents</li>
+                            <li>Filtering of power cables</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Immunity Issues Section -->
+    <section class="troubleshooting-section" id="immunity-issues">
+        <div class="container">
+            <h2>Immunity Issues Troubleshooting</h2>
+            
+            <div class="troubleshooting-content">
+                <h3>Problem Identification</h3>
+                <p>Immunity issues typically manifest as:</p>
+                <ul>
+                    <li>Equipment malfunction during ESD testing</li>
+                    <li>Reset or lockup during EFT testing</li>
+                    <li>Communication errors during RF immunity tests</li>
+                    <li>Functional problems when exposed to external interference sources</li>
+                </ul>
+
+                <h3>Root Cause Analysis</h3>
+                <div class="analysis-grid">
+                    <div class="analysis-card">
+                        <h4>ESD Susceptibility</h4>
+                        <p>Equipment sensitive to electrostatic discharge events.</p>
+                        <p><strong>Solutions:</strong> Add ESD protection, improve grounding, enhance filtering.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>Fast Transient Immunity</h4>
+                        <p>Susceptibility to electrical fast transients and bursts.</p>
+                        <p><strong>Solutions:</strong> Improve power supply filtering, add transient protection.</p>
+                    </div>
+                    <div class="analysis-card">
+                        <h4>RF Immunity</h4>
+                        <p>Problems caused by radiated RF fields.</p>
+                        <p><strong>Solutions:</strong> Enhance shielding, improve filtering, address demodulation issues.</p>
+                    </div>
+                </div>
+
+                <h3>Diagnosis Techniques</h3>
+                <div class="technique-list">
+                    <h4>Immunity Testing</h4>
+                    <ol>
+                        <li>Perform ESD testing per IEC 61000-4-2</li>
+                        <li>Conduct EFT testing per IEC 61000-4-4</li>
+                        <li>Execute surge testing per IEC 61000-4-5</li>
+                        <li>Verify RF immunity per IEC 61000-4-3</li>
+                    </ol>
+
+                    <h4>Functional Verification</h4>
+                    <ol>
+                        <li>Monitor equipment behavior during immunity tests</li>
+                        <li>Record specific failure modes</li>
+                        <li>Identify which interfaces or functions are affected</li>
+                        <li>Determine failure thresholds</li>
+                    </ol>
+                </div>
+
+                <h3>Resolution Strategies</h3>
+                <div class="strategy-grid">
+                    <div class="strategy-card">
+                        <h4>ESD Protection</h4>
+                        <p>Implement protection for ESD events:</p>
+                        <ul>
+                            <li>TVS diodes for I/O interfaces</li>
+                            <li>Varistors for power line protection</li>
+                            <li>Proper grounding and bonding</li>
+                        </ul>
+                    </div>
+                    <div class="strategy-card">
+                        <h4>Filtering for Immunity</h4>
+                        <p>Reduce conducted immunity issues using EPCOS components:</p>
+                        <ul>
+                            <li>Capacitors and chokes for power line filtering</li>
+                            <li>RC networks for signal line filtering</li>
+                            <li>Coordinated protection approaches</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EPCOS Component Solutions -->
+    <section class="component-solutions">
+        <div class="container">
+            <h2>EPCOS Component Solutions</h2>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <h3>EMI Filters</h3>
+                    <p>EPCOS offers comprehensive EMI filtering solutions:</p>
+                    <ul>
+                        <li>B32669 series for safety-certified X and Y capacitors</li>
+                        <li>B78105 series for common mode chokes</li>
+                        <li>B32671 series for standard EMI filtering</li>
+                        <li>Coordinated filter designs using multiple component types</li>
+                    </ul>
+                    <a href="/products/film-capacitors/" class="btn btn-outline">Explore Products</a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>Protection Devices</h3>
+                    <p>Components for improved immunity:</p>
+                    <ul>
+                        <li>B72220S series varistors for overvoltage protection</li>
+                        <li>B72200 series gas discharge tubes for high-energy protection</li>
+                        <li>SMD protection devices for space-constrained applications</li>
+                        <li>TBU devices for coordinated overcurrent and overvoltage protection</li>
+                    </ul>
+                    <a href="/products/protection-devices/" class="btn btn-outline">Explore Products</a>
+                </div>
+                
+                <div class="solution-card">
+                    <h3>Specialized Components</h3>
+                    <p>Advanced components for EMC challenges:</p>
+                    <ul>
+                        <li>Feedthrough capacitors for high-frequency filtering</li>
+                        <li>Three-terminal capacitors for EMI suppression</li>
+                        <li>Specialized ferrite materials for specific frequencies</li>
+                        <li>Integrated filter solutions</li>
+                    </ul>
+                    <a href="/products/" class="btn btn-outline">Explore Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Troubleshooting Quick Reference -->
+    <section class="quick-reference">
+        <div class="container">
+            <h2>Troubleshooting Quick Reference</h2>
+            <div class="reference-table">
+                <h3>Common EMC Problems and Solutions</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Problem</th>
+                            <th>Symptoms</th>
+                            <th>Root Cause</th>
+                            <th>Solution</th>
+                            <th>EPCOS Products</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Excessive Differential Mode Emissions</td>
+                            <td>Peaks at fundamental switching frequency</td>
+                            <td>Inadequate output filtering</td>
+                            <td>Add differential mode filter</td>
+                            <td>B32671 film capacitors, power inductors</td>
+                        </tr>
+                        <tr>
+                            <td>Common Mode Emissions</td>
+                            <td>Peaks at harmonics, high frequency</td>
+                            <td>Poor grounding, cable antennas</td>
+                            <td>Add CM chokes, Y-capacitors</td>
+                            <td>B78105 CM chokes, B32669 Y-caps</td>
+                        </tr>
+                        <tr>
+                            <td>ESD Susceptibility</td>
+                            <td>Equipment reset or malfunction</td>
+                            <td>Insufficient ESD protection</td>
+                            <td>Add TVS/Varistors to I/O</td>
+                            <td>B72220S series varistors</td>
+                        </tr>
+                        <tr>
+                            <td>RF Immunity Issues</td>
+                            <td>Communication errors during testing</td>
+                            <td>Rectification of RF signals</td>
+                            <td>Filter I/O and power lines</td>
+                            <td>B32669 X/Y caps, CM chokes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Resources -->
+    <section class="technical-resources">
+        <div class="container">
+            <h2>Related Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>EMI Filter Design Guide</h3>
+                    <p>Complete guide to designing effective EMI filters for your application</p>
+                    <a href="/support/application-notes.html" class="btn btn-outline">View Guide</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>EMC Design Guidelines</h3>
+                    <p>Preventive design techniques for EMC compliance</p>
+                    <a href="/support/application-notes.html" class="btn btn-outline">View Guidelines</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Testing Procedures</h3>
+                    <p>Guidelines for EMC pre-compliance and formal testing</p>
+                    <a href="#" class="btn btn-outline">View Procedures</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need EMC Troubleshooting Support?</h2>
+            <p>Our technical experts can help diagnose and resolve your specific EMC challenges</p>
+            <div class="cta-buttons">
+                <a href="/contact/" class="btn btn-primary">Contact EMC Expert</a>
+                <a href="/support/" class="btn btn-secondary">Technical Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LiTong Electronics</h3>
+                    <p>EPCOS Authorized Distributor</p>
+                    <p>Global Leader in Passive Components</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/products/">Products</a></li>
+                        <li><a href="/solutions/">Solutions</a></li>
+                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Global Offices</h4>
+                    <ul>
+                        <li>Hong Kong: 5/F, Green 18, 7 Science Park East Avenue</li>
+                        <li>USA: 1776 K St NW, Washington, D.C.</li>
+                        <li>Germany: Potsdamer Platz 1, 10785 Berlin</li>
+                        <li>Japan: Marunouchi Park Building, 2-6-1 Marunouchi, Tokyo</li>
+                        <li>India: Worldmark 1, Aerocity, New Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@elec-distributor.com</li>
+                        <li>WhatsApp: +86 15013702378</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Phone: +852 1234 5678</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LiTong Electronics. EPCOS is a registered trademark of TDK Corporation. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="contact-item">
+            <a href="https://wa.me/8615013702378" target="_blank">📱 WhatsApp</a>
+        </div>
+        <div class="contact-item">
+            <a href="#" onclick="showWeChatQR()">💬 WeChat</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

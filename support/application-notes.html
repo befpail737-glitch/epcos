@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Notes - EPCOS Distributor Technical Support</title>
+    <meta name="description" content="EPCOS application notes covering implementation guides, technical tutorials, and best practices for using EPCOS components in your designs.">
+    <meta name="keywords" content="EPCOS application notes, technical implementation, design guides, component application, engineering resources">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Application Notes - EPCOS Distributor Technical Support">
+    <meta property="og:description" content="EPCOS application notes covering implementation guides, technical tutorials, and best practices for using EPCOS components in your designs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://epcos.elec-distributor.com/support/application-notes.html">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Application Notes - EPCOS Distributor Technical Support",
+        "description": "EPCOS application notes covering implementation guides, technical tutorials, and best practices for using EPCOS components in your designs.",
+        "author": {
+            "@type": "Organization",
+            "name": "LiTong Electronics"
+        },
+        "datePublished": "2023-10-27",
+        "dateModified": "2023-10-27"
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="/">EPCOS Distributor</a></h1>
+                    <p>LiTong - TDK-EPCOS Authorized Agent</p>
+                </div>
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>info@elec-distributor.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: +86 15013702378</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>WeChat: +86 18612518271</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-navigation">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li class="nav-dropdown">
+                        <a href="/products/">Products <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></li>
+                            <li><a href="/products/film-capacitors/">Film Capacitors</a></li>
+                            <li><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></li>
+                            <li><a href="/products/protection-devices/">Protection Devices</a></li>
+                            <li><a href="/products/sensors/">Sensors</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li class="current"><a href="/support/">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <div class="container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/">
+                        <span itemprop="name">Home</span>
+                    </a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/support/">
+                        <span itemprop="name">Support</span>
+                    </a>
+                    <meta itemprop="position" content="2" />
+                </li>
+                <li class="current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">Application Notes</span>
+                    <meta itemprop="position" content="3" />
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Support Overview -->
+    <section class="support-overview">
+        <div class="container">
+            <h1>Application Notes</h1>
+            <div class="support-intro">
+                <div class="intro-text">
+                    <p>Our application notes provide detailed technical implementation guides, design tutorials, and best practices for using EPCOS components in your specific applications. These resources are written by our field application engineers and include practical examples, circuit diagrams, and real-world implementation guidance.</p>
+                </div>
+                
+                <div class="intro-image">
+                    <img src="../assets/images/application-notes-placeholder.jpg" alt="EPCOS Application Notes" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Notes Categories -->
+    <section class="application-categories">
+        <div class="container">
+            <h2>Capacitor Application Notes</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h3>DC-Link Design for Photovoltaic Inverters</h3>
+                    <p>Complete design guide for DC-link implementation in solar inverters using EPCOS components.</p>
+                    <ul>
+                        <li>Sizing calculations for film and electrolytic capacitors</li>
+                        <li>Thermal management strategies</li>
+                        <li>Life calculation methodologies</li>
+                        <li>Layout recommendations</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Oct 15, 2023</span>
+                        <span class="category">Power Electronics</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>EMI Filtering with Film Capacitors</h3>
+                    <p>Implementation guide for EMI filtering in switching power supplies and industrial equipment.</p>
+                    <ul>
+                        <li>Differential and common mode filtering</li>
+                        <li>Component selection criteria</li>
+                        <li>Layout and placement techniques</li>
+                        <li>Compliance testing preparation</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Sep 28, 2023</span>
+                        <span class="category">EMC Design</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>Motor Start and Run Applications</h3>
+                    <p>Detailed guide to implementing motor capacitors in various appliance applications.</p>
+                    <ul>
+                        <li>Single-phase motor types and requirements</li>
+                        <li>Capacitor selection procedures</li>
+                        <li>Protection and safety considerations</li>
+                        <li>Troubleshooting common issues</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Aug 12, 2023</span>
+                        <span class="category">Motor Control</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>High-Frequency Circuit Implementation</h3>
+                    <p>Guidance for implementing capacitors in high-frequency RF and switching applications.</p>
+                    <ul>
+                        <li>Parasitic considerations</li>
+                        <li>ESR and ESL impact analysis</li>
+                        <li>Layout techniques for high frequencies</li>
+                        <li>Component technology comparison</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Jul 20, 2023</span>
+                        <span class="category">RF Design</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inductor Application Notes -->
+    <section class="inductor-notes">
+        <div class="container">
+            <h2>Inductor & Magnetic Application Notes</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h3>DC-DC Converter Inductor Selection</h3>
+                    <p>Comprehensive guide to selecting power inductors for various DC-DC converter topologies.</p>
+                    <ul>
+                        <li>Ripple current calculations</li>
+                        <li>Saturation vs. core loss analysis</li>
+                        <li>Efficiency optimization techniques</li>
+                        <li>Thermal considerations</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Sep 10, 2023</span>
+                        <span class="category">Power Conversion</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>EMI Filter Design with Common Mode Chokes</h3>
+                    <p>Complete guide to designing EMI filters using common mode chokes and capacitors.</p>
+                    <ul>
+                        <li>Common vs. differential mode noise</li>
+                        <li>Component selection and coordination</li>
+                        <li>Filter topology selection</li>
+                        <li>Performance validation techniques</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Aug 5, 2023</span>
+                        <span class="category">EMC Design</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Device Application Notes -->
+    <section class="protection-notes">
+        <div class="container">
+            <h2>Protection Device Application Notes</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h3>Coordinated Surge Protection for Industrial Equipment</h3>
+                    <p>Design guide for implementing multi-stage protection systems in industrial environments.</p>
+                    <ul>
+                        <li>Protection coordination principles</li>
+                        <li>Energy coordination calculations</li>
+                        <li>Location and staging considerations</li>
+                        <li>Performance verification methods</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Oct 5, 2023</span>
+                        <span class="category">Surge Protection</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>Telecom Line Protection Implementation</h3>
+                    <p>Specialized guide for protecting telecommunication equipment from surges.</p>
+                    <ul>
+                        <li>High-frequency considerations</li>
+                        <li>ITU-T compliance requirements</li>
+                        <li>Capacitance impact on signal quality</li>
+                        <li>Testing and validation procedures</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Sep 18, 2023</span>
+                        <span class="category">Telecom Protection</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sensor Application Notes -->
+    <section class="sensor-notes">
+        <div class="container">
+            <h2>Sensor Application Notes</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h3>Thermistor Linearization Techniques</h3>
+                    <p>Methods for linearizing the response of NTC thermistors in temperature measurement systems.</p>
+                    <ul>
+                        <li>Steinhart-Hart equation implementation</li>
+                        <li>Look-up table generation</li>
+                        <li>Hardware linearization circuits</li>
+                        <li>Software compensation techniques</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Aug 25, 2023</span>
+                        <span class="category">Temperature Measurement</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+                
+                <div class="note-card">
+                    <h3>Sensor Signal Conditioning</h3>
+                    <p>Best practices for conditioning sensor signals and interfacing with ADCs.</p>
+                    <ul>
+                        <li>Amplifier selection for sensor signals</li>
+                        <li>Noise reduction techniques</li>
+                        <li>Calibration and accuracy optimization</li>
+                        <li>Microcontroller interface methods</li>
+                    </ul>
+                    <div class="note-meta">
+                        <span class="date">Jul 30, 2023</span>
+                        <span class="category">Signal Conditioning</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download Note</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Application Notes -->
+    <section class="featured-notes">
+        <div class="container">
+            <h2>Featured Application Notes</h2>
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <h3>Complete Guide to Power Supply Design</h3>
+                    <p>A comprehensive application note covering all aspects of power supply design with EPCOS components.</p>
+                    <ul>
+                        <li>Topology selection</li>
+                        <li>Component selection and sizing</li>
+                        <li>EMI considerations</li>
+                        <li>Thermal management</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Download Full Guide</a>
+                </div>
+                
+                <div class="featured-card">
+                    <h3>EMC Compliance for Industrial Equipment</h3>
+                    <p>Step-by-step guide to achieving EMC compliance for industrial equipment designs.</p>
+                    <ul>
+                        <li>Standards interpretation</li>
+                        <li>Design techniques</li>
+                        <li>Testing procedures</li>
+                        <li>Compliance verification</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Download Guide</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Resources -->
+    <section class="technical-resources">
+        <div class="container">
+            <h2>Related Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>Selection Guides</h3>
+                    <p>Guides to help you select the right components for your applications</p>
+                    <a href="/support/selection-guides.html" class="btn btn-outline">View Guides</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Technical Tutorials</h3>
+                    <p>Step-by-step tutorials for specific design challenges</p>
+                    <a href="#" class="btn btn-outline">View Tutorials</a>
+                </div>
+                
+                <div class="resource-card">
+                    <h3>Design Tools</h3>
+                    <p>Interactive tools to assist in your design process</p>
+                    <a href="#" class="btn btn-outline">Access Tools</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Can't Find What You Need?</h2>
+            <p>Contact our technical experts for custom application guidance or to request specific application notes</p>
+            <div class="cta-buttons">
+                <a href="/contact/" class="btn btn-primary">Contact Technical Support</a>
+                <a href="/contact/" class="btn btn-secondary">Request Custom Note</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LiTong Electronics</h3>
+                    <p>EPCOS Authorized Distributor</p>
+                    <p>Global Leader in Passive Components</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/products/">Products</a></li>
+                        <li><a href="/solutions/">Solutions</a></li>
+                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Global Offices</h4>
+                    <ul>
+                        <li>Hong Kong: 5/F, Green 18, 7 Science Park East Avenue</li>
+                        <li>USA: 1776 K St NW, Washington, D.C.</li>
+                        <li>Germany: Potsdamer Platz 1, 10785 Berlin</li>
+                        <li>Japan: Marunouchi Park Building, 2-6-1 Marunouchi, Tokyo</li>
+                        <li>India: Worldmark 1, Aerocity, New Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@elec-distributor.com</li>
+                        <li>WhatsApp: +86 15013702378</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Phone: +852 1234 5678</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LiTong Electronics. EPCOS is a registered trademark of TDK Corporation. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="contact-item">
+            <a href="https://wa.me/8615013702378" target="_blank">📱 WhatsApp</a>
+        </div>
+        <div class="contact-item">
+            <a href="#" onclick="showWeChatQR()">💬 WeChat</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

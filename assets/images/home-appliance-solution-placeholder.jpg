@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#fafafa"/>
+  <rect x="50" y="50" width="500" height="300" fill="#e0e0e0" stroke="#9e9e9e" stroke-width="2"/>
+  <rect x="100" y="120" width="100" height="160" fill="#f5f5f5" stroke="#bdbdbd" stroke-width="2" rx="8"/>
+  <circle cx="150" cy="140" r="10" fill="#757575"/>
+  <rect x="130" y="160" width="40" height="80" fill="#0033a0" opacity="0.8"/>
+  <rect x="250" y="100" width="100" height="200" fill="#f5f5f5" stroke="#bdbdbd" stroke-width="2" rx="8"/>
+  <path d="M270,120 C280,115 290,115 300,120 C310,125 310,135 300,140 C290,145 280,145 270,140 C260,135 260,125 270,120" fill="#4caf50"/>
+  <circle cx="300" cy="220" r="25" fill="#ff9800" opacity="0.7"/>
+  <text x="300" y="350" font-family="Arial, sans-serif" font-size="20" fill="#424242" text-anchor="middle" dominant-baseline="middle">
+    HOME APPLIANCE MOTOR PROTECTION
+  </text>
+  <text x="300" y="80" font-family="Arial, sans-serif" font-size="16" fill="#616161" text-anchor="middle" dominant-baseline="middle">
+    EPCOS Motor Protection Components
+  </text>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e8f5e9"/>
+  <rect x="50" y="50" width="500" height="300" fill="#c8e6c9" stroke="#43a047" stroke-width="2"/>
+  <rect x="150" y="100" width="300" height="200" fill="#a5d6a7" stroke="#2e7d32" stroke-width="2" rx="8"/>
+  <rect x="170" y="120" width="260" height="160" fill="#81c784" stroke="#1b5e20" stroke-width="1" rx="4"/>
+  <rect x="180" y="130" width="240" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="180" y="155" width="240" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="180" y="180" width="240" height="15" fill="#66bb6a" rx="2"/>
+  <rect x="180" y="205" width="150" height="15" fill="#4caf50" rx="2"/>
+  <rect x="180" y="130" width="150" height="15" fill="#43a047" rx="2"/>
+  <circle cx="120" cy="140" r="20" fill="#4caf50" opacity="0.9"/>
+  <path d="M120,140 L140,140" stroke="#1b5e20" stroke-width="3"/>
+  <path d="M120,140 L130,130 M130,150 L120,140" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="480" cy="140" r="20" fill="#4caf50" opacity="0.9"/>
+  <path d="M460,140 L480,140" stroke="#1b5e20" stroke-width="3"/>
+  <path d="M480,140 L490,130 M490,150 L480,140" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="120" cy="260" r="20" fill="#4caf50" opacity="0.9"/>
+  <path d="M120,260 L140,260" stroke="#1b5e20" stroke-width="3"/>
+  <path d="M120,260 L130,250 M130,270 L120,260" stroke="#1b5e20" stroke-width="2"/>
+  <circle cx="480" cy="260" r="20" fill="#4caf50" opacity="0.9"/>
+  <path d="M460,260 L480,260" stroke="#1b5e20" stroke-width="3"/>
+  <path d="M480,260 L490,250 M490,270 L480,260" stroke="#1b5e20" stroke-width="2"/>
+  <text x="300" y="370" font-family="Arial, sans-serif" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="middle">
+    TECHNICAL RESOURCES AND DOCUMENTATION
+  </text>
+  <text x="300" y="80" font-family="Arial, sans-serif" font-size="16" fill="#388e3c" text-anchor="middle" dominant-baseline="middle">
+    Application Notes, Selection Guides, and Design Tools
+  </text>
+</svg>

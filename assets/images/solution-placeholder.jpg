@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#f1f8e9"/>
+  <rect x="50" y="50" width="500" height="300" fill="#dcedc8" stroke="#8bc34a" stroke-width="2"/>
+  <rect x="120" y="120" width="100" height="160" fill="#7cb342" rx="10" opacity="0.8"/>
+  <rect x="250" y="150" width="100" height="100" fill="#4caf50" rx="8" opacity="0.8"/>
+  <rect x="380" y="100" width="80" height="200" fill="#689f38" rx="10" opacity="0.8"/>
+  <path d="M120,120 L220,120 L250,150 L350,150 L350,250 L250,250 L220,280 L120,280 Z" fill="#9ccc65" opacity="0.6"/>
+  <text x="300" y="340" font-family="Arial, sans-serif" font-size="20" fill="#33691e" text-anchor="middle" dominant-baseline="middle">
+    APPLICATION SOLUTIONS
+  </text>
+  <text x="300" y="370" font-family="Arial, sans-serif" font-size="14" fill="#558b2f" text-anchor="middle" dominant-baseline="middle">
+    EPCOS Component Solutions
+  </text>
+</svg>

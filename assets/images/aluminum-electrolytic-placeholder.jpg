@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e3f2fd"/>
+  <rect x="50" y="50" width="500" height="300" fill="#bbdefb" stroke="#1976d2" stroke-width="2"/>
+  <ellipse cx="300" cy="200" rx="120" ry="80" fill="#90caf9" stroke="#1565c0" stroke-width="3"/>
+  <ellipse cx="300" cy="200" rx="90" ry="60" fill="#64b5f6" stroke="#0d47a1" stroke-width="2"/>
+  <rect x="250" y="170" width="100" height="60" fill="#1976d2" rx="8"/>
+  <circle cx="280" cy="200" r="8" fill="#e3f2fd"/>
+  <circle cx="320" cy="200" r="8" fill="#e3f2fd"/>
+  <path d="M250,200 L200,200 M350,200 L400,200" stroke="#1565c0" stroke-width="4"/>
+  <text x="300" y="350" font-family="Arial, sans-serif" font-size="20" fill="#0d47a1" text-anchor="middle" dominant-baseline="middle">
+    ALUMINUM ELECTROLYTIC CAPACITORS
+  </text>
+  <text x="300" y="80" font-family="Arial, sans-serif" font-size="16" fill="#1565c0" text-anchor="middle" dominant-baseline="middle">
+    High Ripple Current / Long Life Series
+  </text>
+</svg>

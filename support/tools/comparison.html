@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Comparison Tool - EPCOS Distributor</title>
+    <meta name="description" content="Compare EPCOS components side-by-side to find the optimal solution for your application. Easily compare specifications, features, and performance metrics.">
+    <meta name="keywords" content="EPCOS comparison tool, component comparison, capacitor comparison, inductor comparison, electronic component selector">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Product Comparison Tool - EPCOS Distributor">
+    <meta property="og:description" content="Compare EPCOS components side-by-side to find the optimal solution for your application. Easily compare specifications, features, and performance metrics.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://epcos.elec-distributor.com/tools/comparison.html">
+    
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "EPCOS Product Comparison Tool",
+        "description": "Interactive tool to compare EPCOS components across multiple parameters and find the optimal solution for your application",
+        "applicationCategory": "ProductComparison",
+        "operatingSystem": "Any",
+        "author": {
+            "@type": "Organization",
+            "name": "LiTong Electronics"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1><a href="/">EPCOS Distributor</a></h1>
+                    <p>LiTong - TDK-EPCOS Authorized Agent</p>
+                </div>
+                <div class="header-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>info@elec-distributor.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: +86 15013702378</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>WeChat: +86 18612518271</span>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-navigation">
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li class="nav-dropdown current">
+                        <a href="/products/">Products <span class="arrow">▼</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></li>
+                            <li><a href="/products/film-capacitors/">Film Capacitors</a></li>
+                            <li><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></li>
+                            <li><a href="/products/protection-devices/">Protection Devices</a></li>
+                            <li><a href="/products/sensors/">Sensors</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li><a href="/support/">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+        <div class="container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/">
+                        <span itemprop="name">Home</span>
+                    </a>
+                    <meta itemprop="position" content="1" />
+                </li>
+                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <a itemprop="item" href="/support/">
+                        <span itemprop="name">Support</span>
+                    </a>
+                    <meta itemprop="position" content="2" />
+                </li>
+                <li class="current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <span itemprop="name">Product Comparison Tool</span>
+                    <meta itemprop="position" content="3" />
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Comparison Tool -->
+    <section class="comparison-tool">
+        <div class="container">
+            <h1>EPCOS Product Comparison Tool</h1>
+            <p>Compare EPCOS components side-by-side to find the optimal solution for your specific application requirements. Select up to 3 components to compare their specifications, features, and performance metrics.</p>
+            
+            <div class="comparison-controls">
+                <div class="control-group">
+                    <label for="componentType">Component Type:</label>
+                    <select id="componentType" onchange="updateProductList()">
+                        <option value="aluminum">Aluminum Electrolytic</option>
+                        <option value="film">Film Capacitors</option>
+                        <option value="inductor">Inductors</option>
+                        <option value="varistor">Varistors</option>
+                        <option value="thermistor">Thermistors</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="productSelect1">Product 1:</label>
+                    <select id="productSelect1" onchange="updateComparison(1)">
+                        <option value="">Select Component</option>
+                        <option value="B43740">B43740 - High Ripple Current</option>
+                        <option value="B43547">B43547 - General Purpose</option>
+                        <option value="B43504">B43504 - Snap-in Terminal</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="productSelect2">Product 2:</label>
+                    <select id="productSelect2" onchange="updateComparison(2)">
+                        <option value="">Select Component</option>
+                        <option value="B43740">B43740 - High Ripple Current</option>
+                        <option value="B43547">B43547 - General Purpose</option>
+                        <option value="B43504">B43504 - Snap-in Terminal</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="productSelect3">Product 3:</label>
+                    <select id="productSelect3" onchange="updateComparison(3)">
+                        <option value="">Select Component</option>
+                        <option value="B43740">B43740 - High Ripple Current</option>
+                        <option value="B43547">B43547 - General Purpose</option>
+                        <option value="B43504">B43504 - Snap-in Terminal</option>
+                    </select>
+                </div>
+                
+                <button onclick="clearComparison()" class="btn btn-outline">Clear Selections</button>
+            </div>
+            
+            <div id="comparisonResult" class="comparison-result">
+                <!-- Comparison table will be generated here -->
+                <div class="comparison-placeholder">
+                    <p>Select components from the dropdowns above to begin comparison</p>
+                    <p>Choose up to 3 components to compare their specifications side-by-side</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Examples -->
+    <section class="comparison-examples">
+        <div class="container">
+            <h2>Comparison Examples</h2>
+            <div class="examples-grid">
+                <div class="example-card">
+                    <h3>High Ripple Current vs. General Purpose</h3>
+                    <p>Compare the B43740 series for high ripple applications with B43547 for general applications</p>
+                    <ul>
+                        <li>Ripple current handling capabilities</li>
+                        <li>Life expectancy differences</li>
+                        <li>Temperature ratings</li>
+                        <li>Price-performance comparison</li>
+                    </ul>
+                    <button onclick="loadComparisonExample('ripple')" class="btn btn-outline">Load Example</button>
+                </div>
+                
+                <div class="example-card">
+                    <h3>Automotive Qualified Options</h3>
+                    <p>Compare automotive-qualified components for AEC-Q200 applications</p>
+                    <ul>
+                        <li>Temperature range capabilities</li>
+                        <li>Vibration and shock ratings</li>
+                        <li>Life expectancy in automotive conditions</li>
+                        <li>Qualified mounting options</li>
+                    </ul>
+                    <button onclick="loadComparisonExample('automotive')" class="btn btn-outline">Load Example</button>
+                </div>
+                
+                <div class="example-card">
+                    <h3>High-Temperature Solutions</h3>
+                    <p>Compare components rated for extended temperature operation</p>
+                    <ul>
+                        <li>Maximum operating temperature</li>
+                        <li>Temperature coefficient differences</li>
+                        <li>Life performance at elevated temperatures</li>
+                        <li>Thermal resistance characteristics</li>
+                    </ul>
+                    <button onclick="loadComparisonExample('high-temp')" class="btn btn-outline">Load Example</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits of Component Comparison -->
+    <section class="comparison-benefits">
+        <div class="container">
+            <h2>Benefits of Using Our Comparison Tool</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>Time Savings</h3>
+                    <p>Quickly compare specifications side-by-side without searching through multiple datasheets, saving valuable design time.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <h3>Optimal Selection</h3>
+                    <p>Make informed decisions by seeing all relevant parameters in one view to select the best component for your requirements.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <h3>Cost Optimization</h3>
+                    <p>Balance performance requirements with cost considerations to optimize your bill of materials.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <h3>Tech Support Ready</h3>
+                    <p>Use the comparison results when discussing options with our technical support team for more informed consultations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use -->
+    <section class="how-to-use">
+        <div class="container">
+            <h2>How to Use the Comparison Tool</h2>
+            <ol class="instructions">
+                <li><strong>Select Component Type</strong> from the dropdown to narrow your product options</li>
+                <li><strong>Choose Components</strong> by selecting specific part numbers from each selection box</li>
+                <li><strong>View Comparison</strong> as the table updates with specifications for selected components</li>
+                <li><strong>Expand View</strong> by clicking on parameters for more detailed information</li>
+                <li><strong>Contact Us</strong> with your comparison results to get expert recommendations</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need Expert Guidance?</h2>
+            <p>Our application engineers can help interpret comparison results and recommend the optimal solution for your specific application</p>
+            <div class="cta-buttons">
+                <a href="/contact/" class="btn btn-primary">Contact Application Engineer</a>
+                <a href="/support/" class="btn btn-secondary">Technical Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LiTong Electronics</h3>
+                    <p>EPCOS Authorized Distributor</p>
+                    <p>Global Leader in Passive Components</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/products/">Products</a></li>
+                        <li><a href="/solutions/">Solutions</a></li>
+                        <li><a href="/support/">Support</a></li>
+                        <li><a href="/news/">News</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Global Offices</h4>
+                    <ul>
+                        <li>Hong Kong: 5/F, Green 18, 7 Science Park East Avenue</li>
+                        <li>USA: 1776 K St NW, Washington, D.C.</li>
+                        <li>Germany: Potsdamer Platz 1, 10785 Berlin</li>
+                        <li>Japan: Marunouchi Park Building, 2-6-1 Marunouchi, Tokyo</li>
+                        <li>India: Worldmark 1, Aerocity, New Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Email: info@elec-distributor.com</li>
+                        <li>WhatsApp: +86 15013702378</li>
+                        <li>WeChat: +86 18612518271</li>
+                        <li>Phone: +852 1234 5678</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 LiTong Electronics. EPCOS is a registered trademark of TDK Corporation. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <div class="contact-item">
+            <a href="https://wa.me/8615013702378" target="_blank">📱 WhatsApp</a>
+        </div>
+        <div class="contact-item">
+            <a href="#" onclick="showWeChatQR()">💬 WeChat</a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/page-specific.js"></script>
+    
+    <script>
+        // Sample component data for comparison
+        const componentData = {
+            "B43740": {
+                name: "B43740 Series - High Ripple Current",
+                description: "Aluminum electrolytic capacitors with enhanced ripple current capability",
+                specs: {
+                    capacitance: "10µF - 150000µF",
+                    voltage: "10V - 500V",
+                    rippleCurrent: "Up to 3.9 Arms",
+                    life: "8000h at +105°C",
+                    tempRange: "-40°C to +105°C",
+                    applications: "Power electronics, motor drives, renewable energy",
+                    package: "Radial/Snap-in",
+                    features: "High ripple, long life, automotive qualified"
+                }
+            },
+            "B43547": {
+                name: "B43547 Series - General Purpose",
+                description: "Standard aluminum electrolytic capacitors for general applications",
+                specs: {
+                    capacitance: "10µF - 56000µF",
+                    voltage: "10V - 500V",
+                    rippleCurrent: "Up to 2.2 Arms",
+                    life: "2000h at +105°C",
+                    tempRange: "-40°C to +105°C",
+                    applications: "Consumer, commercial power supplies",
+                    package: "Radial/Screw terminal",
+                    features: "Cost effective, reliable, wide range"
+                }
+            },
+            "B43504": {
+                name: "B43504 Series - Snap-in Terminal",
+                description: "High-capacitance snap-in aluminum electrolytic capacitors",
+                specs: {
+                    capacitance: "1000µF - 220000µF",
+                    voltage: "16V - 500V",
+                    rippleCurrent: "Up to 5.5 Arms",
+                    life: "5000h at +105°C",
+                    tempRange: "-40°C to +105°C",
+                    applications: "High-power industrial applications",
+                    package: "Snap-in terminal",
+                    features: "High capacitance, robust terminals, high ripple"
+                }
+            },
+            "B32673": {
+                name: "B32673 Series - High dv/dt Film",
+                description: "Film capacitors for high dv/dt applications with superior EMI performance",
+                specs: {
+                    capacitance: "0.001µF - 4.7µF",
+                    voltage: "250VAC - 1250VAC",
+                    dvdt: "Up to 2000 V/µs",
+                    life: "100,000h minimum",
+                    tempRange: "-40°C to +105°C",
+                    applications: "IGBT snubber, EMI filtering",
+                    package: "Leaded/Chassis mount",
+                    features: "Self-healing, high dv/dt, low inductance"
+                }
+            },
+            "B72220S": {
+                name: "B72220S Series - High-Energy Varistors",
+                description: "Metal oxide varistors for overvoltage protection applications",
+                specs: {
+                    voltage: "18V - 680V (AC), 27-1000V (DC)",
+                    energy: "0.1J - 400J",
+                    maxCurrent: "200A - 10000A",
+                    capacitance: "20pF - 400nF",
+                    tempRange: "-40°C to +125°C",
+                    applications: "AC/DC power protection, EMI suppression",
+                    package: "Radial/Disc",
+                    features: "High energy, low clamping, automotive qualified"
+                }
+            }
+        };
+
+        // Function to update product list based on component type
+        function updateProductList() {
+            const componentType = document.getElementById('componentType').value;
+            const productSelects = [
+                document.getElementById('productSelect1'),
+                document.getElementById('productSelect2'),
+                document.getElementById('productSelect3')
+            ];
+            
+            // Define product options based on selected component type
+            let options = [];
+            switch(componentType) {
+                case 'aluminum':
+                    options = [
+                        { value: "B43740", text: "B43740 - High Ripple Current" },
+                        { value: "B43547", text: "B43547 - General Purpose" },
+                        { value: "B43504", text: "B43504 - Snap-in Terminal" },
+                        { value: "B43505", text: "B43505 - SMD High Temp" },
+                        { value: "B43741", text: "B43741 - Ultra Long Life" }
+                    ];
+                    break;
+                case 'film':
+                    options = [
+                        { value: "B32673", text: "B32673 - High dv/dt" },
+                        { value: "B32671", text: "B32671 - Standard AC Filter" },
+                        { value: "B32669", text: "B32669 - Safety Capacitors" }
+                    ];
+                    break;
+                case 'varistor':
+                    options = [
+                        { value: "B72220S", text: "B72220S - High-Energy MOV" },
+                        { value: "B72200S", text: "B72200S - Gas Discharge Tube" },
+                        { value: "B73200S", text: "B73200S - TBU Protector" }
+                    ];
+                    break;
+                default:
+                    options = [
+                        { value: "B43740", text: "B43740 - High Ripple Current" },
+                        { value: "B43547", text: "B43547 - General Purpose" },
+                        { value: "B43504", text: "B43504 - Snap-in Terminal" }
+                    ];
+            }
+            
+            // Update all three selection boxes
+            productSelects.forEach(select => {
+                // Preserve current selection
+                const currentSelection = select.value;
+                
+                // Clear existing options except first empty one
+                select.innerHTML = '<option value="">Select Component</option>';
+                
+                // Add new options
+                options.forEach(option => {
+                    const opt = document.createElement('option');
+                    opt.value = option.value;
+                    opt.text = option.text;
+                    if (opt.value === currentSelection) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            });
+            
+            // Update comparison if any selections are made
+            updateComparison(1);
+            updateComparison(2);
+            updateComparison(3);
+        }
+
+        // Function to update comparison view
+        function updateComparison(selectNumber) {
+            // Get selected products
+            const product1 = document.getElementById('productSelect1').value;
+            const product2 = document.getElementById('productSelect2').value;
+            const product3 = document.getElementById('productSelect3').value;
+            
+            // Get all non-empty selections
+            const selections = [product1, product2, product3].filter(item => item !== '');
+            
+            if (selections.length < 2) {
+                // Show placeholder if not enough selections
+                document.getElementById('comparisonResult').innerHTML = `
+                    <div class="comparison-placeholder">
+                        <p>Select at least 2 components to begin comparison</p>
+                        <p>Choose up to 3 components to compare their specifications side-by-side</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            // Build comparison table
+            let tableHTML = '<table class="comparison-table">';
+            
+            // Get all possible spec keys from selected components
+            const allSpecKeys = new Set();
+            selections.forEach(selection => {
+                if (componentData[selection]) {
+                    Object.keys(componentData[selection].specs).forEach(key => {
+                        allSpecKeys.add(key);
+                    });
+                }
+            });
+            
+            // Create header row
+            tableHTML += '<thead><tr><th>Specification</th>';
+            selections.forEach(selection => {
+                if (componentData[selection]) {
+                    tableHTML += `<th>${componentData[selection].name}</th>`;
+                }
+            });
+            tableHTML += '</tr></thead>';
+            
+            // Create data rows
+            tableHTML += '<tbody>';
+            allSpecKeys.forEach(key => {
+                tableHTML += `<tr><td>${key.replace(/([A-Z])/g, ' $1').toUpperCase()}</td>`;
+                selections.forEach(selection => {
+                    if (componentData[selection] && componentData[selection].specs[key]) {
+                        tableHTML += `<td>${componentData[selection].specs[key]}</td>`;
+                    } else {
+                        tableHTML += '<td>-</td>';
+                    }
+                });
+                tableHTML += '</tr>';
+            });
+            tableHTML += '</tbody></table>';
+            
+            document.getElementById('comparisonResult').innerHTML = tableHTML;
+        }
+
+        // Function to clear comparison
+        function clearComparison() {
+            document.getElementById('productSelect1').value = '';
+            document.getElementById('productSelect2').value = '';
+            document.getElementById('productSelect3').value = '';
+            document.getElementById('comparisonResult').innerHTML = `
+                <div class="comparison-placeholder">
+                    <p>Select components from the dropdowns above to begin comparison</p>
+                    <p>Choose up to 3 components to compare their specifications side-by-side</p>
+                </div>
+            `;
+        }
+
+        // Function to load comparison examples
+        function loadComparisonExample(exampleType) {
+            switch(exampleType) {
+                case 'ripple':
+                    document.getElementById('productSelect1').value = 'B43740';
+                    document.getElementById('productSelect2').value = 'B43547';
+                    updateComparison(1);
+                    updateComparison(2);
+                    break;
+                case 'automotive':
+                    document.getElementById('productSelect1').value = 'B43505';
+                    document.getElementById('productSelect2').value = 'B43741';
+                    updateComparison(1);
+                    updateComparison(2);
+                    break;
+                case 'high-temp':
+                    document.getElementById('productSelect1').value = 'B43740';
+                    document.getElementById('productSelect2').value = 'B43504';
+                    document.getElementById('productSelect3').value = 'B43505';
+                    updateComparison(1);
+                    updateComparison(2);
+                    updateComparison(3);
+                    break;
+            }
+        }
+    </script>
+</body>
+</html>

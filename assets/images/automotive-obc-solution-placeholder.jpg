@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e0f2f1"/>
+  <rect x="50" y="50" width="500" height="300" fill="#b2dfdb" stroke="#009688" stroke-width="2"/>
+  <rect x="120" y="150" width="120" height="100" fill="#00897b" rx="8" opacity="0.9"/>
+  <rect x="240" y="180" width="120" height="70" fill="#26a69a" rx="6" opacity="0.9"/>
+  <circle cx="400" cy="200" r="35" fill="#009688" opacity="0.9"/>
+  <path d="M150,120 L150,150 M200,120 L200,150 M250,120 L250,180 M300,120 L300,180 M350,120 L350,200 M400,120 L400,200" stroke="#00796b" stroke-width="3"/>
+  <text x="300" y="350" font-family="Arial, sans-serif" font-size="20" fill="#00695c" text-anchor="middle" dominant-baseline="middle">
+    AUTOMOTIVE OBC SOLUTION
+  </text>
+  <text x="300" y="60" font-family="Arial, sans-serif" font-size="16" fill="#00695c" text-anchor="middle" dominant-baseline="middle">
+    On-Board Charger Magnetic Components
+  </text>
+</svg>

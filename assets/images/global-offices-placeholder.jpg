@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="no"?>
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e0f7fa"/>
+  <rect x="50" y="50" width="500" height="300" fill="#b2ebf2" stroke="#0097a7" stroke-width="2"/>
+  <circle cx="150" cy="120" r="15" fill="#00838f" opacity="0.8"/>
+  <circle cx="450" cy="120" r="15" fill="#00838f" opacity="0.8"/>
+  <circle cx="300" cy="280" r="15" fill="#00838f" opacity="0.8"/>
+  <circle cx="200" cy="250" r="12" fill="#00838f" opacity="0.6"/>
+  <circle cx="400" cy="250" r="12" fill="#00838f" opacity="0.6"/>
+  <circle cx="120" cy="250" r="12" fill="#00838f" opacity="0.6"/>
+  <circle cx="480" cy="250" r="12" fill="#00838f" opacity="0.6"/>
+  <path d="M150,120 L300,280 M450,120 L300,280 M200,250 L300,280 M400,250 L300,280 M120,250 L300,280 M480,250 L300,280" stroke="#006064" stroke-width="2" opacity="0.5"/>
+  <rect x="135" y="95" width="30" height="20" fill="#00bcd4" opacity="0.9"/>
+  <rect x="435" y="95" width="30" height="20" fill="#00bcd4" opacity="0.9"/>
+  <rect x="285" y="255" width="30" height="20" fill="#00bcd4" opacity="0.9"/>
+  <text x="150" y="85" font-family="Arial, sans-serif" font-size="10" fill="#004d40" text-anchor="middle" dominant-baseline="middle">
+    ASIA-PACIFIC
+  </text>
+  <text x="450" y="85" font-family="Arial, sans-serif" font-size="10" fill="#004d40" text-anchor="middle" dominant-baseline="middle">
+    EUROPE
+  </text>
+  <text x="300" y="320" font-family="Arial, sans-serif" font-size="10" fill="#004d40" text-anchor="middle" dominant-baseline="middle">
+    AMERICAS
+  </text>
+  <path d="M100,100 C150,70 250,70 300,100 C350,130 450,130 500,100" stroke="#00838f" stroke-width="1" fill="none"/>
+  <path d="M100,150 C150,120 250,120 300,150 C350,180 450,180 500,150" stroke="#00838f" stroke-width="1" fill="none"/>
+  <path d="M100,200 C150,170 250,170 300,200 C350,230 450,230 500,200" stroke="#00838f" stroke-width="1" fill="none"/>
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="18" fill="#006064" text-anchor="middle" dominant-baseline="middle">
+    GLOBAL OFFICES AND SUPPORT NETWORK
+  </text>
+</svg>
