@@ -353,6 +353,21 @@ function validateForm(form) {
     return isValid;
 }
 
+// Initialize scroll effects for header
+function initScrollEffects() {
+    const header = document.querySelector('.site-header');
+
+    window.addEventListener('scroll', function() {
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (scrollTop > 10) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+}
+
 // Initialize all website functionality
 function initWebsite() {
     initMobileNavigation();
@@ -363,7 +378,8 @@ function initWebsite() {
     initDynamicContent();
     initTabs();
     initImageCarousels();
-    
+    initScrollEffects();
+
     // Add any additional initialization here
     console.log('Website initialized successfully');
 }

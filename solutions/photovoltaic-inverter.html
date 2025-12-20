@@ -43,7 +43,7 @@
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/modern-styles.css">
 </head>
 <body>
     <!-- Header -->
@@ -120,27 +120,39 @@
     <!-- Solution Overview -->
     <section class="solution-overview">
         <div class="container">
-            <h1>Photovoltaic Inverter DC-Link Solutions</h1>
-            <div class="solution-intro">
-                <div class="intro-text">
-                    <p>LiTong Electronics provides comprehensive DC-link solutions for photovoltaic inverter applications using EPCOS high-performance components. Our solution addresses the critical requirements of solar power conversion including high ripple current handling, extended operational life in harsh environmental conditions, and reliable performance over 20+ year design lifespans.</p>
-                    
-                    <p>Our PV inverter DC-link solutions combine EPCOS high-ripple current film capacitors with long-life aluminum electrolytic capacitors to achieve optimal performance and reliability in demanding renewable energy applications.</p>
-                    
-                    <div class="key-benefits">
-                        <h3>Key Benefits</h3>
-                        <ul>
-                            <li>20+ year design life in outdoor applications</li>
-                            <li>High ripple current capability for IGBT switching applications</li>
-                            <li>Wide temperature range operation (-40°C to +85°C)</li>
-                            <li>High reliability in harsh outdoor environments</li>
-                            <li>Optimized cost-performance balance</li>
-                        </ul>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h1 class="fade-in">Photovoltaic Inverter DC-Link Solutions</h1>
+                </div>
+            </div>
+            <div class="grid-container">
+                <div class="grid-span-12 grid-span-md-7">
+                    <div class="card">
+                        <div class="intro-text">
+                            <p>LiTong Electronics provides comprehensive DC-link solutions for photovoltaic inverter applications using EPCOS high-performance components. Our solution addresses the critical requirements of solar power conversion including high ripple current handling, extended operational life in harsh environmental conditions, and reliable performance over 20+ year design lifespans.</p>
+
+                            <p>Our PV inverter DC-link solutions combine EPCOS high-ripple current film capacitors with long-life aluminum electrolytic capacitors to achieve optimal performance and reliability in demanding renewable energy applications.</p>
+
+                            <div class="key-benefits">
+                                <h3>Key Benefits</h3>
+                                <ul>
+                                    <li>20+ year design life in outdoor applications</li>
+                                    <li>High ripple current capability for IGBT switching applications</li>
+                                    <li>Wide temperature range operation (-40°C to +85°C)</li>
+                                    <li>High reliability in harsh outdoor environments</li>
+                                    <li>Optimized cost-performance balance</li>
+                                </ul>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                
-                <div class="intro-image">
-                    <img src="../assets/images/pv-inverter-solution-placeholder.jpg" alt="EPCOS Photovoltaic Inverter DC-Link Solution" />
+
+                <div class="grid-span-12 grid-span-md-5">
+                    <div class="card">
+                        <div class="intro-image">
+                            <img src="../assets/images/pv-inverter-solution-placeholder.jpg" alt="EPCOS Photovoltaic Inverter DC-Link Solution" />
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -149,30 +161,42 @@
     <!-- Application Details -->
     <section class="application-details">
         <div class="container">
-            <h2>Application Requirements</h2>
-            <div class="requirements-grid">
-                <div class="requirement-card">
-                    <h3>Thermal Challenges</h3>
-                    <p>PV inverters operate in harsh outdoor environments with temperature variations from -40°C to +85°C ambient. Components must maintain performance and life under these conditions while handling high ripple currents from IGBT switching.</p>
-                    <p>Self-heating from ripple current can add 15-25°C to ambient temperature, requiring components rated for +105°C or higher.</p>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Application Requirements</h2>
                 </div>
-                
-                <div class="requirement-card">
-                    <h3>Life Expectancy</h3>
-                    <p>Solar installations have 20-25 year expected lifespans, requiring DC-link components with corresponding operational life in harsh environmental conditions. This necessitates components capable of 100,000+ hours operational life.</p>
-                    <p>Accelerated life models must account for temperature, voltage, and ripple current stress simultaneously.</p>
+            </div>
+            <div class="grid-container">
+                <div class="requirement-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Thermal Challenges</h3>
+                        <p>PV inverters operate in harsh outdoor environments with temperature variations from -40°C to +85°C ambient. Components must maintain performance and life under these conditions while handling high ripple currents from IGBT switching.</p>
+                        <p>Self-heating from ripple current can add 15-25°C to ambient temperature, requiring components rated for +105°C or higher.</p>
+                    </div>
                 </div>
-                
-                <div class="requirement-card">
-                    <h3>Ripple Current Handling</h3>
-                    <p>DC-link capacitors must handle high ripple currents from PWM inverter switching. For a typical 5kW inverter, ripple current can reach 15-20A RMS at switching frequencies of 10-20kHz.</p>
-                    <p>Capacitors must maintain low ESR to minimize losses while handling these currents.</p>
+
+                <div class="requirement-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Life Expectancy</h3>
+                        <p>Solar installations have 20-25 year expected lifespans, requiring DC-link components with corresponding operational life in harsh environmental conditions. This necessitates components capable of 100,000+ hours operational life.</p>
+                        <p>Accelerated life models must account for temperature, voltage, and ripple current stress simultaneously.</p>
+                    </div>
                 </div>
-                
-                <div class="requirement-card">
-                    <h3>Reliability</h3>
-                    <p>For large solar installations, component failures result in significant revenue loss and high service costs. DC-link components must demonstrate exceptional reliability with MTBF > 500,000 hours.</p>
-                    <p>Redundancy and fault-tolerant design approaches may be necessary for critical installations.</p>
+
+                <div class="requirement-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Ripple Current Handling</h3>
+                        <p>DC-link capacitors must handle high ripple currents from PWM inverter switching. For a typical 5kW inverter, ripple current can reach 15-20A RMS at switching frequencies of 10-20kHz.</p>
+                        <p>Capacitors must maintain low ESR to minimize losses while handling these currents.</p>
+                    </div>
+                </div>
+
+                <div class="requirement-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Reliability</h3>
+                        <p>For large solar installations, component failures result in significant revenue loss and high service costs. DC-link components must demonstrate exceptional reliability with MTBF > 500,000 hours.</p>
+                        <p>Redundancy and fault-tolerant design approaches may be necessary for critical installations.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -347,30 +371,42 @@
     <!-- Technical Resources -->
     <section class="technical-resources">
         <div class="container">
-            <h2>Technical Resources</h2>
-            <div class="resources-grid">
-                <div class="resource-card">
-                    <h3>PV Inverter Design Guide</h3>
-                    <p>Comprehensive guide to DC-link design for photovoltaic inverters using EPCOS components.</p>
-                    <a href="/support/application-notes/pv-design-guide.pdf" class="btn btn-outline">Download Guide</a>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Technical Resources</h2>
                 </div>
-                
-                <div class="resource-card">
-                    <h3>DC-Link Calculator</h3>
-                    <p>Interactive tool for calculating DC-link capacitance requirements and component selection.</p>
-                    <a href="/support/tools/dc-link-calculator.html" class="btn btn-outline">Use Tool</a>
+            </div>
+            <div class="grid-container">
+                <div class="resource-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>PV Inverter Design Guide</h3>
+                        <p>Comprehensive guide to DC-link design for photovoltaic inverters using EPCOS components.</p>
+                        <a href="/support/application-notes/pv-design-guide.pdf" class="btn btn-outline">Download Guide</a>
+                    </div>
                 </div>
-                
-                <div class="resource-card">
-                    <h3>Life Prediction Tool</h3>
-                    <p>Calculate expected operational life under specific application conditions.</p>
-                    <a href="/support/tools/life-calculator.html" class="btn btn-outline">Access Tool</a>
+
+                <div class="resource-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>DC-Link Calculator</h3>
+                        <p>Interactive tool for calculating DC-link capacitance requirements and component selection.</p>
+                        <a href="/support/tools/dc-link-calculator.html" class="btn btn-outline">Use Tool</a>
+                    </div>
                 </div>
-                
-                <div class="resource-card">
-                    <h3>Reference Designs</h3>
-                    <p>Proven circuit implementations using EPCOS components for PV applications.</p>
-                    <a href="/support/resources/reference-designs.html" class="btn btn-outline">View Designs</a>
+
+                <div class="resource-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Life Prediction Tool</h3>
+                        <p>Calculate expected operational life under specific application conditions.</p>
+                        <a href="/support/tools/life-calculator.html" class="btn btn-outline">Access Tool</a>
+                    </div>
+                </div>
+
+                <div class="resource-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Reference Designs</h3>
+                        <p>Proven circuit implementations using EPCOS components for PV applications.</p>
+                        <a href="/support/resources/reference-designs.html" class="btn btn-outline">View Designs</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -411,13 +447,15 @@
     </section>
 
     <!-- Call to Action -->
-    <section class="cta-section">
+    <section class="cta-module">
         <div class="container">
-            <h2>Need PV Inverter Design Support?</h2>
-            <p>Contact our application engineering team for DC-link design assistance tailored to your specific requirements</p>
-            <div class="cta-buttons">
-                <a href="/contact/" class="btn btn-primary">Contact FAE</a>
-                <a href="/contact/" class="btn btn-secondary">Request Design Review</a>
+            <div class="cta-content fade-in">
+                <h2>Need PV Inverter Design Support?</h2>
+                <p>Contact our application engineering team for DC-link design assistance tailored to your specific requirements</p>
+                <div class="cta-buttons">
+                    <a href="/contact/" class="btn btn-primary">Contact FAE</a>
+                    <a href="/contact/" class="btn btn-secondary">Request Design Review</a>
+                </div>
             </div>
         </div>
     </section>
