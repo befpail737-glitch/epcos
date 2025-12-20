@@ -40,7 +40,7 @@
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/modern-styles.css">
 </head>
 <body>
     <!-- Header -->
@@ -111,16 +111,24 @@
     <!-- Products Overview -->
     <section class="products-overview">
         <div class="container">
-            <h1>EPCOS Product Portfolio</h1>
-            <div class="overview-intro">
-                <div class="intro-text">
-                    <p>LiTong Electronics offers the complete range of EPCOS electronic components from TDK Corporation. As an authorized distributor, we provide authentic components with full technical support and application guidance. Our product portfolio covers capacitors, inductors, protection devices, and sensors designed for demanding applications across multiple industries.</p>
-                    
-                    <p>Each EPCOS component is manufactured to the highest quality standards ensuring long-term reliability in harsh operating environments. Our technical team provides application support to help you select the optimal components for your specific requirements.</p>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h1 class="fade-in">EPCOS Product Portfolio</h1>
                 </div>
-                
-                <div class="intro-image">
-                    <img src="../assets/images/products-overview-placeholder.jpg" alt="EPCOS Electronic Components Portfolio" />
+            </div>
+            <div class="grid-container">
+                <div class="grid-span-12 grid-span-md-7">
+                    <div class="intro-text">
+                        <p>LiTong Electronics offers the complete range of EPCOS electronic components from TDK Corporation. As an authorized distributor, we provide authentic components with full technical support and application guidance. Our product portfolio covers capacitors, inductors, protection devices, and sensors designed for demanding applications across multiple industries.</p>
+
+                        <p>Each EPCOS component is manufactured to the highest quality standards ensuring long-term reliability in harsh operating environments. Our technical team provides application support to help you select the optimal components for your specific requirements.</p>
+                    </div>
+                </div>
+
+                <div class="grid-span-12 grid-span-md-5">
+                    <div class="card">
+                        <img src="../assets/images/products-overview-placeholder.jpg" alt="EPCOS Electronic Components Portfolio" style="width: 100%; height: auto;" />
+                    </div>
                 </div>
             </div>
         </div>
@@ -129,71 +137,85 @@
     <!-- Product Categories -->
     <section class="product-categories">
         <div class="container">
-            <h2>Product Categories</h2>
-            <div class="categories-grid">
-                <div class="category-card">
-                    <div class="category-icon">🔋</div>
-                    <h3><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic Capacitors</a></h3>
-                    <p>High-capacitance solutions for power applications with excellent ripple current handling capabilities and long operational life.</p>
-                    <ul class="features">
-                        <li>Extended life ratings up to 8000h at +105°C</li>
-                        <li>High ripple current capability</li>
-                        <li>Wide voltage range (6.3V to 500V)</li>
-                        <li>Multiple case sizes and mounting options</li>
-                    </ul>
-                    <a href="/products/aluminum-electrolytic/" class="btn btn-outline">Explore Products</a>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Product Categories</h2>
                 </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">⚡</div>
-                    <h3><a href="/products/film-capacitors/">Film Capacitors</a></h3>
-                    <p>Self-healing film capacitors for AC applications, EMI filtering, and high-reliability applications.</p>
-                    <ul class="features">
-                        <li>Metallized polypropylene construction</li>
-                        <li>Self-healing properties enhance reliability</li>
-                        <li>High dv/dt ratings for switching applications</li>
-                        <li>Safety-certified X and Y capacitors</li>
-                    </ul>
-                    <a href="/products/film-capacitors/" class="btn btn-outline">Explore Products</a>
+            </div>
+            <div class="grid-container">
+                <div class="category-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="category-icon">🔋</div>
+                        <h3><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic Capacitors</a></h3>
+                        <p>High-capacitance solutions for power applications with excellent ripple current handling capabilities and long operational life.</p>
+                        <ul class="features">
+                            <li>Extended life ratings up to 8000h at +105°C</li>
+                            <li>High ripple current capability</li>
+                            <li>Wide voltage range (6.3V to 500V)</li>
+                            <li>Multiple case sizes and mounting options</li>
+                        </ul>
+                        <a href="/products/aluminum-electrolytic/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🔌</div>
-                    <h3><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></h3>
-                    <p>Power inductors, common mode chokes, and ferrite materials for power conversion and filtering.</p>
-                    <ul class="features">
-                        <li>High saturation current ratings</li>
-                        <li>Low core losses for efficiency</li>
-                        <li>EMI filtering components</li>
-                        <li>Automotive-qualified options</li>
-                    </ul>
-                    <a href="/products/inductors-ferrites/" class="btn btn-outline">Explore Products</a>
+
+                <div class="category-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="category-icon">⚡</div>
+                        <h3><a href="/products/film-capacitors/">Film Capacitors</a></h3>
+                        <p>Self-healing film capacitors for AC applications, EMI filtering, and high-reliability applications.</p>
+                        <ul class="features">
+                            <li>Metallized polypropylene construction</li>
+                            <li>Self-healing properties enhance reliability</li>
+                            <li>High dv/dt ratings for switching applications</li>
+                            <li>Safety-certified X and Y capacitors</li>
+                        </ul>
+                        <a href="/products/film-capacitors/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🛡️</div>
-                    <h3><a href="/products/protection-devices/">Protection Devices</a></h3>
-                    <p>Overvoltage and overcurrent protection devices including varistors, gas discharge tubes, and PPTC components.</p>
-                    <ul class="features">
-                        <li>TVS diodes and varistors</li>
-                        <li>Gas discharge tubes (GDTs)</li>
-                        <li>PPTC resettable fuses</li>
-                        <li>Surge protection solutions</li>
-                    </ul>
-                    <a href="/products/protection-devices/" class="btn btn-outline">Explore Products</a>
+
+                <div class="category-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="category-icon">🔌</div>
+                        <h3><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></h3>
+                        <p>Power inductors, common mode chokes, and ferrite materials for power conversion and filtering.</p>
+                        <ul class="features">
+                            <li>High saturation current ratings</li>
+                            <li>Low core losses for efficiency</li>
+                            <li>EMI filtering components</li>
+                            <li>Automotive-qualified options</li>
+                        </ul>
+                        <a href="/products/inductors-ferrites/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
-                
-                <div class="category-card">
-                    <div class="category-icon">🌡️</div>
-                    <h3><a href="/products/sensors/">Sensors</a></h3>
-                    <p>Temperature, pressure, and humidity sensors including NTC/PTC thermistors for measurement and control.</p>
-                    <ul class="features">
-                        <li>NTC thermistors for temperature sensing</li>
-                        <li>PTC thermistors for protection</li>
-                        <li>High accuracy and stability</li>
-                        <li>Multiple package options</li>
-                    </ul>
-                    <a href="/products/sensors/" class="btn btn-outline">Explore Products</a>
+
+                <div class="category-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="category-icon">🛡️</div>
+                        <h3><a href="/products/protection-devices/">Protection Devices</a></h3>
+                        <p>Overvoltage and overcurrent protection devices including varistors, gas discharge tubes, and PPTC components.</p>
+                        <ul class="features">
+                            <li>TVS diodes and varistors</li>
+                            <li>Gas discharge tubes (GDTs)</li>
+                            <li>PPTC resettable fuses</li>
+                            <li>Surge protection solutions</li>
+                        </ul>
+                        <a href="/products/protection-devices/" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+
+                <div class="category-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="category-icon">🌡️</div>
+                        <h3><a href="/products/sensors/">Sensors</a></h3>
+                        <p>Temperature, pressure, and humidity sensors including NTC/PTC thermistors for measurement and control.</p>
+                        <ul class="features">
+                            <li>NTC thermistors for temperature sensing</li>
+                            <li>PTC thermistors for protection</li>
+                            <li>High accuracy and stability</li>
+                            <li>Multiple package options</li>
+                        </ul>
+                        <a href="/products/sensors/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -202,46 +224,58 @@
     <!-- Product Highlights -->
     <section class="product-highlights">
         <div class="container">
-            <h2>Featured Products</h2>
-            <div class="highlights-grid">
-                <div class="highlight-card">
-                    <h3>High-Temperature Aluminum Electrolytic</h3>
-                    <p>B43740 series with 8000-hour life rating at +105°C operation</p>
-                    <ul>
-                        <li>Ideal for DC-link applications</li>
-                        <li>High ripple current capability</li>
-                        <li>Automotive and industrial qualified</li>
-                    </ul>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Featured Products</h2>
                 </div>
-                
-                <div class="highlight-card">
-                    <h3>High dv/dt Film Capacitors</h3>
-                    <p>B32673 series for IGBT snubber applications with 2000 V/µs rating</p>
-                    <ul>
-                        <li>Low inductance design</li>
-                        <li>Excellent self-healing properties</li>
-                        <li>High peak current capability</li>
-                    </ul>
+            </div>
+            <div class="grid-container">
+                <div class="highlight-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>High-Temperature Aluminum Electrolytic</h3>
+                        <p>B43740 series with 8000-hour life rating at +105°C operation</p>
+                        <ul>
+                            <li>Ideal for DC-link applications</li>
+                            <li>High ripple current capability</li>
+                            <li>Automotive and industrial qualified</li>
+                        </ul>
+                    </div>
                 </div>
-                
-                <div class="highlight-card">
-                    <h3>AEC-Q200 Qualified Components</h3>
-                    <p>Automotive-qualified components meeting AEC-Q200 requirements</p>
-                    <ul>
-                        <li>Extended temperature operation</li>
-                        <li>Vibration and shock tested</li>
-                        <li>Long-term reliability verified</li>
-                    </ul>
+
+                <div class="highlight-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>High dv/dt Film Capacitors</h3>
+                        <p>B32673 series for IGBT snubber applications with 2000 V/µs rating</p>
+                        <ul>
+                            <li>Low inductance design</li>
+                            <li>Excellent self-healing properties</li>
+                            <li>High peak current capability</li>
+                        </ul>
+                    </div>
                 </div>
-                
-                <div class="highlight-card">
-                    <h3>Safety-Certified Components</h3>
-                    <p>IEC 60384-14 certified X and Y safety capacitors</p>
-                    <ul>
-                        <li>Multiple safety agency approvals</li>
-                        <li>System-level safety protection</li>
-                        <li>EMI filtering applications</li>
-                    </ul>
+
+                <div class="highlight-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>AEC-Q200 Qualified Components</h3>
+                        <p>Automotive-qualified components meeting AEC-Q200 requirements</p>
+                        <ul>
+                            <li>Extended temperature operation</li>
+                            <li>Vibration and shock tested</li>
+                            <li>Long-term reliability verified</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Safety-Certified Components</h3>
+                        <p>IEC 60384-14 certified X and Y safety capacitors</p>
+                        <ul>
+                            <li>Multiple safety agency approvals</li>
+                            <li>System-level safety protection</li>
+                            <li>EMI filtering applications</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -250,28 +284,36 @@
     <!-- Quality & Support -->
     <section class="quality-support">
         <div class="container">
-            <h2>Quality & Technical Support</h2>
-            <div class="quality-content">
-                <div class="quality-features">
-                    <h3>Why Choose EPCOS Components</h3>
-                    <ul>
-                        <li><strong>Authenticity Guaranteed:</strong> All components sourced directly from EPCOS manufacturing facilities</li>
-                        <li><strong>Quality Assured:</strong> Components manufactured to ISO 9001 and IATF 16949 standards</li>
-                        <li><strong>Global Supply Chain:</strong> Direct access to EPCOS manufacturing facilities worldwide</li>
-                        <li><strong>Technical Support:</strong> Field application engineers with deep EPCOS product knowledge</li>
-                        <li><strong>Extended Availability:</strong> Long-term product roadmaps and obsolescence management</li>
-                    </ul>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Quality & Technical Support</h2>
                 </div>
-                
-                <div class="support-features">
-                    <h3>Our Support Services</h3>
-                    <ul>
-                        <li><strong>Component Selection:</strong> Expert guidance on selecting the optimal EPCOS components</li>
-                        <li><strong>Design Support:</strong> Technical assistance from initial design through production</li>
-                        <li><strong>Application Engineering:</strong> Specialized support for complex applications</li>
-                        <li><strong>Testing Services:</strong> Component validation and failure analysis</li>
-                        <li><strong>Training:</strong> Technical seminars and workshops on EPCOS technologies</li>
-                    </ul>
+            </div>
+            <div class="grid-container">
+                <div class="quality-features grid-span-12 grid-span-md-6">
+                    <div class="card">
+                        <h3>Why Choose EPCOS Components</h3>
+                        <ul>
+                            <li><strong>Authenticity Guaranteed:</strong> All components sourced directly from EPCOS manufacturing facilities</li>
+                            <li><strong>Quality Assured:</strong> Components manufactured to ISO 9001 and IATF 16949 standards</li>
+                            <li><strong>Global Supply Chain:</strong> Direct access to EPCOS manufacturing facilities worldwide</li>
+                            <li><strong>Technical Support:</strong> Field application engineers with deep EPCOS product knowledge</li>
+                            <li><strong>Extended Availability:</strong> Long-term product roadmaps and obsolescence management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="support-features grid-span-12 grid-span-md-6">
+                    <div class="card">
+                        <h3>Our Support Services</h3>
+                        <ul>
+                            <li><strong>Component Selection:</strong> Expert guidance on selecting the optimal EPCOS components</li>
+                            <li><strong>Design Support:</strong> Technical assistance from initial design through production</li>
+                            <li><strong>Application Engineering:</strong> Specialized support for complex applications</li>
+                            <li><strong>Testing Services:</strong> Component validation and failure analysis</li>
+                            <li><strong>Training:</strong> Technical seminars and workshops on EPCOS technologies</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -280,49 +322,67 @@
     <!-- Industries Served -->
     <section class="industries-served">
         <div class="container">
-            <h2>Industries Served</h2>
-            <div class="industries-grid">
-                <div class="industry-card">
-                    <h3>Automotive</h3>
-                    <p>Power electronics, safety systems, infotainment, and electrification</p>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Industries Served</h2>
                 </div>
-                
-                <div class="industry-card">
-                    <h3>Industrial</h3>
-                    <p>Motor drives, power supplies, automation, and process control</p>
+            </div>
+            <div class="grid-container">
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Automotive</h3>
+                        <p>Power electronics, safety systems, infotainment, and electrification</p>
+                    </div>
                 </div>
-                
-                <div class="industry-card">
-                    <h3>Consumer Electronics</h3>
-                    <p>Power adapters, appliances, and portable devices</p>
+
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Industrial</h3>
+                        <p>Motor drives, power supplies, automation, and process control</p>
+                    </div>
                 </div>
-                
-                <div class="industry-card">
-                    <h3>Telecommunications</h3>
-                    <p>Base stations, networking equipment, and data centers</p>
+
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Consumer Electronics</h3>
+                        <p>Power adapters, appliances, and portable devices</p>
+                    </div>
                 </div>
-                
-                <div class="industry-card">
-                    <h3>Renewable Energy</h3>
-                    <p>Solar inverters, wind power systems, and energy storage</p>
+
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Telecommunications</h3>
+                        <p>Base stations, networking equipment, and data centers</p>
+                    </div>
                 </div>
-                
-                <div class="industry-card">
-                    <h3>Medical</h3>
-                    <p>Medical equipment requiring high reliability and safety</p>
+
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Renewable Energy</h3>
+                        <p>Solar inverters, wind power systems, and energy storage</p>
+                    </div>
+                </div>
+
+                <div class="industry-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Medical</h3>
+                        <p>Medical equipment requiring high reliability and safety</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Call to Action -->
-    <section class="cta-section">
+    <section class="cta-module">
         <div class="container">
-            <h2>Find the Right EPCOS Component for Your Application</h2>
-            <p>Our application engineering team can help you select the optimal EPCOS components for your specific requirements</p>
-            <div class="cta-buttons">
-                <a href="/contact/" class="btn btn-primary">Contact Technical Support</a>
-                <a href="/contact/" class="btn btn-secondary">Request Sample</a>
+            <div class="cta-content fade-in">
+                <h2>Find the Right EPCOS Component for Your Application</h2>
+                <p>Our application engineering team can help you select the optimal EPCOS components for your specific requirements</p>
+                <div class="cta-buttons">
+                    <a href="/contact/" class="btn btn-primary">Contact Technical Support</a>
+                    <a href="/contact/" class="btn btn-secondary">Request Sample</a>
+                </div>
             </div>
         </div>
     </section>

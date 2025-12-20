@@ -61,7 +61,7 @@
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/modern-styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -134,38 +134,40 @@
     <!-- Trusted Partner Section -->
     <section class="trusted-partner">
         <div class="container">
-            <div class="partner-content">
-                <div class="partner-text">
+            <div class="grid-container">
+                <div class="grid-span-12 grid-span-md-7">
                     <h2>Your Trusted EPCOS Partner</h2>
                     <p>LiTong Electronics is an authorized EPCOS (TDK-Electronics) distributor with 18+ years of experience providing electronic components to global customers. As an authorized agent, we offer genuine EPCOS components with full quality assurance, comprehensive technical support, and reliable supply chain management.</p>
-                    
+
                     <p>Our expertise spans the complete EPCOS product portfolio including capacitors, inductors, protection devices, and sensors. We specialize in power electronics applications, automotive systems, industrial equipment, and telecommunications infrastructure solutions.</p>
-                    
-                    <div class="partner-features">
-                        <div class="feature">
+
+                    <div class="partner-features grid-container">
+                        <div class="feature grid-span-3">
                             <h3>18+ Years</h3>
                             <p>Industry experience</p>
                         </div>
-                        
-                        <div class="feature">
+
+                        <div class="feature grid-span-3">
                             <h3>Authorized</h3>
                             <p>TDK-EPCOS partnership</p>
                         </div>
-                        
-                        <div class="feature">
+
+                        <div class="feature grid-span-3">
                             <h3>Global</h3>
                             <p>Supply & support</p>
                         </div>
-                        
-                        <div class="feature">
+
+                        <div class="feature grid-span-3">
                             <h3>Technical</h3>
                             <p>Application support</p>
                         </div>
                     </div>
                 </div>
-                
-                <div class="partner-image">
-                    <img src="assets/images/trusted-partner-placeholder.jpg" alt="LiTong as a Trusted EPCOS Distributor" />
+
+                <div class="grid-span-12 grid-span-md-5">
+                    <div class="card">
+                        <img src="assets/images/trusted-partner-placeholder.jpg" alt="LiTong as a Trusted EPCOS Distributor" style="width: 100%; height: auto;" />
+                    </div>
                 </div>
             </div>
         </div>
@@ -174,58 +176,70 @@
     <!-- Core Product Areas -->
     <section class="core-products">
         <div class="container">
-            <h2>Core Product Areas</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-icon">🔋</div>
-                    <h3><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></h3>
-                    <p>High-capacitance solutions with extended life ratings up to 8000 hours at +105°C for power electronics applications.</p>
-                    <ul>
-                        <li>High ripple current capability</li>
-                        <li>Extended operational life</li>
-                        <li>Multiple mounting options</li>
-                        <li>Automotive qualified options</li>
-                    </ul>
-                    <a href="/products/aluminum-electrolytic/" class="btn btn-outline">Explore Products</a>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Core Product Areas</h2>
                 </div>
-                
-                <div class="product-card">
-                    <div class="product-icon">⚡</div>
-                    <h3><a href="/products/film-capacitors/">Film Capacitors</a></h3>
-                    <p>Self-healing film capacitors for AC applications, EMI filtering, and high-reliability applications.</p>
-                    <ul>
-                        <li>Self-healing properties</li>
-                        <li>Safety-certified options</li>
-                        <li>High dv/dt capability</li>
-                        <li>Extended temperature range</li>
-                    </ul>
-                    <a href="/products/film-capacitors/" class="btn btn-outline">Explore Products</a>
+            </div>
+            <div class="grid-container">
+                <div class="product-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="product-icon">🔋</div>
+                        <h3><a href="/products/aluminum-electrolytic/">Aluminum Electrolytic</a></h3>
+                        <p>High-capacitance solutions with extended life ratings up to 8000 hours at +105°C for power electronics applications.</p>
+                        <ul>
+                            <li>High ripple current capability</li>
+                            <li>Extended operational life</li>
+                            <li>Multiple mounting options</li>
+                            <li>Automotive qualified options</li>
+                        </ul>
+                        <a href="/products/aluminum-electrolytic/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
-                
-                <div class="product-card">
-                    <div class="product-icon">🔧</div>
-                    <h3><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></h3>
-                    <p>Power inductors, common mode chokes, and ferrite materials for power conversion and EMI filtering.</p>
-                    <ul>
-                        <li>High saturation current</li>
-                        <li>Low core losses</li>
-                        <li>EMI filtering solutions</li>
-                        <li>Automotive qualified options</li>
-                    </ul>
-                    <a href="/products/inductors-ferrites/" class="btn btn-outline">Explore Products</a>
+
+                <div class="product-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="product-icon">⚡</div>
+                        <h3><a href="/products/film-capacitors/">Film Capacitors</a></h3>
+                        <p>Self-healing film capacitors for AC applications, EMI filtering, and high-reliability applications.</p>
+                        <ul>
+                            <li>Self-healing properties</li>
+                            <li>Safety-certified options</li>
+                            <li>High dv/dt capability</li>
+                            <li>Extended temperature range</li>
+                        </ul>
+                        <a href="/products/film-capacitors/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
-                
-                <div class="product-card">
-                    <div class="product-icon">🛡️</div>
-                    <h3><a href="/products/protection-devices/">Protection Devices</a></h3>
-                    <p>Comprehensive protection solutions including varistors, gas discharge tubes, and TBU high-speed protectors.</p>
-                    <ul>
-                        <li>Surge protection devices</li>
-                        <li>Coordinated protection approaches</li>
-                        <li>High-energy handling capability</li>
-                        <li>Fast response time</li>
-                    </ul>
-                    <a href="/products/protection-devices/" class="btn btn-outline">Explore Products</a>
+
+                <div class="product-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="product-icon">🔧</div>
+                        <h3><a href="/products/inductors-ferrites/">Inductors & Ferrites</a></h3>
+                        <p>Power inductors, common mode chokes, and ferrite materials for power conversion and EMI filtering.</p>
+                        <ul>
+                            <li>High saturation current</li>
+                            <li>Low core losses</li>
+                            <li>EMI filtering solutions</li>
+                            <li>Automotive qualified options</li>
+                        </ul>
+                        <a href="/products/inductors-ferrites/" class="btn btn-outline">Explore Products</a>
+                    </div>
+                </div>
+
+                <div class="product-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <div class="product-icon">🛡️</div>
+                        <h3><a href="/products/protection-devices/">Protection Devices</a></h3>
+                        <p>Comprehensive protection solutions including varistors, gas discharge tubes, and TBU high-speed protectors.</p>
+                        <ul>
+                            <li>Surge protection devices</li>
+                            <li>Coordinated protection approaches</li>
+                            <li>High-energy handling capability</li>
+                            <li>Fast response time</li>
+                        </ul>
+                        <a href="/products/protection-devices/" class="btn btn-outline">Explore Products</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -234,33 +248,43 @@
     <!-- Applications -->
     <section class="applications">
         <div class="container">
-            <h2>Key Applications</h2>
-            <div class="apps-grid">
-                <div class="app-card">
-                    <h3>Automotive & Transportation</h3>
-                    <p>EV power train components, OBC systems, safety-critical applications with AEC-Q200 qualified components.</p>
-                    <div class="app-image">
-                        <img src="assets/images/automotive-application-placeholder.jpg" alt="EPCOS Automotive Solutions" />
-                    </div>
-                    <a href="/solutions/automotive-obc.html" class="btn btn-outline">View Solutions</a>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Key Applications</h2>
                 </div>
-                
-                <div class="app-card">
-                    <h3>Industrial & Power Electronics</h3>
-                    <p>Motor drives, power supplies, renewable energy systems with high-reliability and extended life requirements.</p>
-                    <div class="app-image">
-                        <img src="assets/images/industrial-application-placeholder.jpg" alt="EPCOS Industrial Solutions" />
+            </div>
+            <div class="grid-container">
+                <div class="app-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Automotive & Transportation</h3>
+                        <p>EV power train components, OBC systems, safety-critical applications with AEC-Q200 qualified components.</p>
+                        <div class="app-image">
+                            <img src="assets/images/automotive-application-placeholder.jpg" alt="EPCOS Automotive Solutions" style="width: 100%; height: auto;" />
+                        </div>
+                        <a href="/solutions/automotive-obc.html" class="btn btn-outline">View Solutions</a>
                     </div>
-                    <a href="/solutions/industrial-drive.html" class="btn btn-outline">View Solutions</a>
                 </div>
-                
-                <div class="app-card">
-                    <h3>Telecommunications</h3>
-                    <p>5G base stations, data centers, and network equipment with specialized protection and filtering components.</p>
-                    <div class="app-image">
-                        <img src="assets/images/telecom-application-placeholder.jpg" alt="EPCOS Telecom Solutions" />
+
+                <div class="app-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Industrial & Power Electronics</h3>
+                        <p>Motor drives, power supplies, renewable energy systems with high-reliability and extended life requirements.</p>
+                        <div class="app-image">
+                            <img src="assets/images/industrial-application-placeholder.jpg" alt="EPCOS Industrial Solutions" style="width: 100%; height: auto;" />
+                        </div>
+                        <a href="/solutions/industrial-drive.html" class="btn btn-outline">View Solutions</a>
                     </div>
-                    <a href="/solutions/telecom-protection.html" class="btn btn-outline">View Solutions</a>
+                </div>
+
+                <div class="app-card grid-span-12 grid-span-md-6 grid-span-lg-4">
+                    <div class="card">
+                        <h3>Telecommunications</h3>
+                        <p>5G base stations, data centers, and network equipment with specialized protection and filtering components.</p>
+                        <div class="app-image">
+                            <img src="assets/images/telecom-application-placeholder.jpg" alt="EPCOS Telecom Solutions" style="width: 100%; height: auto;" />
+                        </div>
+                        <a href="/solutions/telecom-protection.html" class="btn btn-outline">View Solutions</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -269,50 +293,62 @@
     <!-- Why Choose Us -->
     <section class="why-choose-us">
         <div class="container">
-            <h2>Why Choose LiTong as Your EPCOS Distributor</h2>
-            <div class="reasons-grid">
-                <div class="reason-card">
-                    <h3>Technical Expertise</h3>
-                    <p>Our field application engineers have deep EPCOS component knowledge and provide design-in support throughout your project lifecycle.</p>
-                    <ul>
-                        <li>Expertise in EPCOS technologies</li>
-                        <li>Design and application support</li>
-                        <li>Simulation models and tools</li>
-                        <li>Reference designs and schematics</li>
-                    </ul>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Why Choose LiTong as Your EPCOS Distributor</h2>
                 </div>
-                
-                <div class="reason-card">
-                    <h3>Global Supply Chain</h3>
-                    <p>Direct access to EPCOS manufacturing facilities with strategic inventory positioning for reliable supply.</p>
-                    <ul>
-                        <li>Direct manufacturer relationships</li>
-                        <li>Strategic inventory positioning</li>
-                        <li>Supply continuity programs</li>
-                        <li>Counterfeit-free assurance</li>
-                    </ul>
+            </div>
+            <div class="grid-container">
+                <div class="reason-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Technical Expertise</h3>
+                        <p>Our field application engineers have deep EPCOS component knowledge and provide design-in support throughout your project lifecycle.</p>
+                        <ul>
+                            <li>Expertise in EPCOS technologies</li>
+                            <li>Design and application support</li>
+                            <li>Simulation models and tools</li>
+                            <li>Reference designs and schematics</li>
+                        </ul>
+                    </div>
                 </div>
-                
-                <div class="reason-card">
-                    <h3>Quality Assurance</h3>
-                    <p>Comprehensive quality systems with component traceability, authenticity verification, and compliance support.</p>
-                    <ul>
-                        <li>ISO 9001:2015 certified</li>
-                        <li>Component traceability</li>
-                        <li>Authenticity verification</li>
-                        <li>Compliance documentation</li>
-                    </ul>
+
+                <div class="reason-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Global Supply Chain</h3>
+                        <p>Direct access to EPCOS manufacturing facilities with strategic inventory positioning for reliable supply.</p>
+                        <ul>
+                            <li>Direct manufacturer relationships</li>
+                            <li>Strategic inventory positioning</li>
+                            <li>Supply continuity programs</li>
+                            <li>Counterfeit-free assurance</li>
+                        </ul>
+                    </div>
                 </div>
-                
-                <div class="reason-card">
-                    <h3>Comprehensive Support</h3>
-                    <p>Complete support ecosystem including technical resources, training, and design tools.</p>
-                    <ul>
-                        <li>Application notes and guides</li>
-                        <li>Training and technical seminars</li>
-                        <li>Design tools and calculators</li>
-                        <li>Failure analysis services</li>
-                    </ul>
+
+                <div class="reason-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Quality Assurance</h3>
+                        <p>Comprehensive quality systems with component traceability, authenticity verification, and compliance support.</p>
+                        <ul>
+                            <li>ISO 9001:2015 certified</li>
+                            <li>Component traceability</li>
+                            <li>Authenticity verification</li>
+                            <li>Compliance documentation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="reason-card grid-span-12 grid-span-md-6 grid-span-lg-3">
+                    <div class="card">
+                        <h3>Comprehensive Support</h3>
+                        <p>Complete support ecosystem including technical resources, training, and design tools.</p>
+                        <ul>
+                            <li>Application notes and guides</li>
+                            <li>Training and technical seminars</li>
+                            <li>Design tools and calculators</li>
+                            <li>Failure analysis services</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
@@ -321,44 +357,54 @@
     <!-- Latest News -->
     <section class="latest-news">
         <div class="container">
-            <h2>Latest News & Resources</h2>
-            <div class="news-grid">
-                <article class="news-card">
-                    <img src="assets/images/latest-news-placeholder.jpg" alt="EPCOS Releases New High-Temperature Capacitors" />
-                    <div class="news-content">
-                        <div class="news-meta">
-                            <span class="date">October 15, 2023</span>
-                            <span class="category">Product Release</span>
+            <div class="grid-container">
+                <div class="grid-span-12">
+                    <h2 class="fade-in">Latest News & Resources</h2>
+                </div>
+            </div>
+            <div class="grid-container">
+                <article class="news-card grid-span-12 grid-span-md-4">
+                    <div class="card">
+                        <img src="assets/images/latest-news-placeholder.jpg" alt="EPCOS Releases New High-Temperature Capacitors" style="width: 100%; height: auto;" />
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="date">October 15, 2023</span>
+                                <span class="category">Product Release</span>
+                            </div>
+                            <h3><a href="/news/news1.html">EPCOS Releases New Generation of High-Temperature Capacitors</a></h3>
+                            <p>EPCOS introduces a new series of aluminum electrolytic capacitors designed for extreme temperature applications up to +125°C with extended operational life.</p>
+                            <a href="/news/news1.html" class="read-more">Read More</a>
                         </div>
-                        <h3><a href="/news/news1.html">EPCOS Releases New Generation of High-Temperature Capacitors</a></h3>
-                        <p>EPCOS introduces a new series of aluminum electrolytic capacitors designed for extreme temperature applications up to +125°C with extended operational life.</p>
-                        <a href="/news/news1.html" class="read-more">Read More</a>
                     </div>
                 </article>
-                
-                <article class="news-card">
-                    <img src="assets/images/latest-update-placeholder.jpg" alt="LiTong Achieves Platinum Distributor Status" />
-                    <div class="news-content">
-                        <div class="news-meta">
-                            <span class="date">September 22, 2023</span>
-                            <span class="category">Company Update</span>
+
+                <article class="news-card grid-span-12 grid-span-md-4">
+                    <div class="card">
+                        <img src="assets/images/latest-update-placeholder.jpg" alt="LiTong Achieves Platinum Distributor Status" style="width: 100%; height: auto;" />
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="date">September 22, 2023</span>
+                                <span class="category">Company Update</span>
+                            </div>
+                            <h3><a href="/news/news2.html">LiTong Achieves TDK-EPCOS Platinum Distributor Status</a></h3>
+                            <p>Recognition for outstanding sales performance and technical support capabilities in the Asia-Pacific region.</p>
+                            <a href="/news/news2.html" class="read-more">Read More</a>
                         </div>
-                        <h3><a href="/news/news2.html">LiTong Achieves TDK-EPCOS Platinum Distributor Status</a></h3>
-                        <p>Recognition for outstanding sales performance and technical support capabilities in the Asia-Pacific region.</p>
-                        <a href="/news/news2.html" class="read-more">Read More</a>
                     </div>
                 </article>
-                
-                <article class="news-card">
-                    <img src="assets/images/technical-resource-placeholder.jpg" alt="New Application Note DC-link Design" />
-                    <div class="news-content">
-                        <div class="news-meta">
-                            <span class="date">August 30, 2023</span>
-                            <span class="category">Technical Resource</span>
+
+                <article class="news-card grid-span-12 grid-span-md-4">
+                    <div class="card">
+                        <img src="assets/images/technical-resource-placeholder.jpg" alt="New Application Note DC-link Design" style="width: 100%; height: auto;" />
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="date">August 30, 2023</span>
+                                <span class="category">Technical Resource</span>
+                            </div>
+                            <h3><a href="/news/news3.html">New Application Note: DC-Link Design for Photovoltaic Inverters</a></h3>
+                            <p>Comprehensive guide to designing reliable DC-link circuits using EPCOS components for solar applications.</p>
+                            <a href="/news/news3.html" class="read-more">Read More</a>
                         </div>
-                        <h3><a href="/news/news3.html">New Application Note: DC-Link Design for Photovoltaic Inverters</a></h3>
-                        <p>Comprehensive guide to designing reliable DC-link circuits using EPCOS components for solar applications.</p>
-                        <a href="/news/news3.html" class="read-more">Read More</a>
                     </div>
                 </article>
             </div>
@@ -366,9 +412,9 @@
     </section>
 
     <!-- Call to Action -->
-    <section class="cta-section">
+    <section class="cta-module">
         <div class="container">
-            <div class="cta-content">
+            <div class="cta-content fade-in">
                 <h2>Ready to Enhance Your Design with EPCOS Components?</h2>
                 <p>Connect with our technical team to find the optimal EPCOS solutions for your application requirements</p>
                 <div class="cta-buttons">
